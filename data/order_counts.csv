@@ -1,0 +1,1025 @@
+order,count,calculation
+1,1,SmallGrp small-order formula
+2,1,SmallGrp small-order formula
+3,1,SmallGrp small-order formula
+4,2,SmallGrp small-order formula
+5,1,SmallGrp small-order formula
+6,2,SmallGrp small-order formula
+7,1,SmallGrp small-order formula
+8,5,SmallGrp small-order formula
+9,2,SmallGrp small-order formula
+10,2,SmallGrp small-order formula
+11,1,SmallGrp small-order formula
+12,5,SmallGrp small-order formula
+13,1,SmallGrp small-order formula
+14,2,SmallGrp small-order formula
+15,1,SmallGrp small-order formula
+16,14,SmallGrp lists
+17,1,SmallGrp small-order formula
+18,5,SmallGrp small-order formula
+19,1,SmallGrp small-order formula
+20,5,SmallGrp small-order formula
+21,2,SmallGrp small-order formula
+22,2,SmallGrp small-order formula
+23,1,SmallGrp small-order formula
+24,15,SmallGrp lists
+25,2,SmallGrp small-order formula
+26,2,SmallGrp small-order formula
+27,5,SmallGrp small-order formula
+28,4,SmallGrp small-order formula
+29,1,SmallGrp small-order formula
+30,4,SmallGrp small-order formula
+31,1,SmallGrp small-order formula
+32,51,SmallGrp lists
+33,1,SmallGrp small-order formula
+34,2,SmallGrp small-order formula
+35,1,SmallGrp small-order formula
+36,14,SmallGrp lists
+37,1,SmallGrp small-order formula
+38,2,SmallGrp small-order formula
+39,2,SmallGrp small-order formula
+40,14,SmallGrp lists
+41,1,SmallGrp small-order formula
+42,6,SmallGrp small-order formula
+43,1,SmallGrp small-order formula
+44,4,SmallGrp small-order formula
+45,2,SmallGrp small-order formula
+46,2,SmallGrp small-order formula
+47,1,SmallGrp small-order formula
+48,52,SmallGrp lists
+49,2,SmallGrp small-order formula
+50,5,SmallGrp small-order formula
+51,1,SmallGrp small-order formula
+52,5,SmallGrp small-order formula
+53,1,SmallGrp small-order formula
+54,15,SmallGrp lists
+55,2,SmallGrp small-order formula
+56,13,SmallGrp lists
+57,2,SmallGrp small-order formula
+58,2,SmallGrp small-order formula
+59,1,SmallGrp small-order formula
+60,13,SmallGrp lists
+61,1,SmallGrp small-order formula
+62,2,SmallGrp small-order formula
+63,4,SmallGrp small-order formula
+64,267,SmallGrp lists
+65,1,SmallGrp small-order formula
+66,4,SmallGrp small-order formula
+67,1,SmallGrp small-order formula
+68,5,SmallGrp small-order formula
+69,1,SmallGrp small-order formula
+70,4,SmallGrp small-order formula
+71,1,SmallGrp small-order formula
+72,50,SmallGrp lists
+73,1,SmallGrp small-order formula
+74,2,SmallGrp small-order formula
+75,3,SmallGrp small-order formula
+76,4,SmallGrp small-order formula
+77,1,SmallGrp small-order formula
+78,6,SmallGrp small-order formula
+79,1,SmallGrp small-order formula
+80,52,SmallGrp lists
+81,15,SmallGrp lists
+82,2,SmallGrp small-order formula
+83,1,SmallGrp small-order formula
+84,15,SmallGrp lists
+85,1,SmallGrp small-order formula
+86,2,SmallGrp small-order formula
+87,1,SmallGrp small-order formula
+88,12,SmallGrp lists
+89,1,SmallGrp small-order formula
+90,10,SmallGrp lists
+91,1,SmallGrp small-order formula
+92,4,SmallGrp small-order formula
+93,2,SmallGrp small-order formula
+94,2,SmallGrp small-order formula
+95,1,SmallGrp small-order formula
+96,231,SmallGrp lists
+97,1,SmallGrp small-order formula
+98,5,SmallGrp small-order formula
+99,2,SmallGrp small-order formula
+100,16,SmallGrp lists
+101,1,SmallGrp small-order formula
+102,4,SmallGrp small-order formula
+103,1,SmallGrp small-order formula
+104,14,SmallGrp lists
+105,2,SmallGrp small-order formula
+106,2,SmallGrp small-order formula
+107,1,SmallGrp small-order formula
+108,45,SmallGrp lists
+109,1,SmallGrp small-order formula
+110,6,SmallGrp small-order formula
+111,2,SmallGrp small-order formula
+112,43,SmallGrp lists
+113,1,SmallGrp small-order formula
+114,6,SmallGrp small-order formula
+115,1,SmallGrp small-order formula
+116,5,SmallGrp small-order formula
+117,4,SmallGrp small-order formula
+118,2,SmallGrp small-order formula
+119,1,SmallGrp small-order formula
+120,47,SmallGrp lists
+121,2,SmallGrp small-order formula
+122,2,SmallGrp small-order formula
+123,1,SmallGrp small-order formula
+124,4,SmallGrp small-order formula
+125,5,SmallGrp small-order formula
+126,16,SmallGrp lists
+127,1,SmallGrp small-order formula
+128,2328,SmallGrp lists
+129,2,SmallGrp small-order formula
+130,4,SmallGrp small-order formula
+131,1,SmallGrp small-order formula
+132,10,SmallGrp lists
+133,1,SmallGrp small-order formula
+134,2,SmallGrp small-order formula
+135,5,SmallGrp lists
+136,15,SmallGrp lists
+137,1,SmallGrp small-order formula
+138,4,SmallGrp small-order formula
+139,1,SmallGrp small-order formula
+140,11,SmallGrp lists
+141,1,SmallGrp small-order formula
+142,2,SmallGrp small-order formula
+143,1,SmallGrp small-order formula
+144,197,SmallGrp lists
+145,1,SmallGrp small-order formula
+146,2,SmallGrp small-order formula
+147,6,SmallGrp small-order formula
+148,5,SmallGrp small-order formula
+149,1,SmallGrp small-order formula
+150,13,SmallGrp lists
+151,1,SmallGrp small-order formula
+152,12,SmallGrp lists
+153,2,SmallGrp small-order formula
+154,4,SmallGrp small-order formula
+155,2,SmallGrp small-order formula
+156,18,SmallGrp lists
+157,1,SmallGrp small-order formula
+158,2,SmallGrp small-order formula
+159,1,SmallGrp small-order formula
+160,238,SmallGrp lists
+161,1,SmallGrp small-order formula
+162,55,SmallGrp lists
+163,1,SmallGrp small-order formula
+164,5,SmallGrp small-order formula
+165,2,SmallGrp small-order formula
+166,2,SmallGrp small-order formula
+167,1,SmallGrp small-order formula
+168,57,SmallGrp lists
+169,2,SmallGrp small-order formula
+170,4,SmallGrp small-order formula
+171,5,SmallGrp small-order formula
+172,4,SmallGrp small-order formula
+173,1,SmallGrp small-order formula
+174,4,SmallGrp small-order formula
+175,2,SmallGrp small-order formula
+176,42,SmallGrp lists
+177,1,SmallGrp small-order formula
+178,2,SmallGrp small-order formula
+179,1,SmallGrp small-order formula
+180,37,SmallGrp lists
+181,1,SmallGrp small-order formula
+182,4,SmallGrp small-order formula
+183,2,SmallGrp small-order formula
+184,12,SmallGrp lists
+185,1,SmallGrp small-order formula
+186,6,SmallGrp small-order formula
+187,1,SmallGrp small-order formula
+188,4,SmallGrp small-order formula
+189,13,SmallGrp lists
+190,4,SmallGrp small-order formula
+191,1,SmallGrp small-order formula
+192,1543,SmallGrp lists
+193,1,SmallGrp small-order formula
+194,2,SmallGrp small-order formula
+195,2,SmallGrp small-order formula
+196,12,SmallGrp lists
+197,1,SmallGrp small-order formula
+198,10,SmallGrp lists
+199,1,SmallGrp small-order formula
+200,52,SmallGrp lists
+201,2,SmallGrp small-order formula
+202,2,SmallGrp small-order formula
+203,2,SmallGrp small-order formula
+204,12,SmallGrp lists
+205,2,SmallGrp small-order formula
+206,2,SmallGrp small-order formula
+207,2,SmallGrp small-order formula
+208,51,SmallGrp lists
+209,1,SmallGrp small-order formula
+210,12,SmallGrp lists
+211,1,SmallGrp small-order formula
+212,5,SmallGrp small-order formula
+213,1,SmallGrp small-order formula
+214,2,SmallGrp small-order formula
+215,1,SmallGrp small-order formula
+216,177,SmallGrp lists
+217,1,SmallGrp small-order formula
+218,2,SmallGrp small-order formula
+219,2,SmallGrp small-order formula
+220,15,SmallGrp lists
+221,1,SmallGrp small-order formula
+222,6,SmallGrp small-order formula
+223,1,SmallGrp small-order formula
+224,197,SmallGrp lists
+225,6,SmallGrp lists
+226,2,SmallGrp small-order formula
+227,1,SmallGrp small-order formula
+228,15,SmallGrp lists
+229,1,SmallGrp small-order formula
+230,4,SmallGrp small-order formula
+231,2,SmallGrp small-order formula
+232,14,SmallGrp lists
+233,1,SmallGrp small-order formula
+234,16,SmallGrp lists
+235,1,SmallGrp small-order formula
+236,4,SmallGrp small-order formula
+237,2,SmallGrp small-order formula
+238,4,SmallGrp small-order formula
+239,1,SmallGrp small-order formula
+240,208,SmallGrp lists
+241,1,SmallGrp small-order formula
+242,5,SmallGrp small-order formula
+243,67,SmallGrp lists
+244,5,SmallGrp small-order formula
+245,2,SmallGrp small-order formula
+246,4,SmallGrp small-order formula
+247,1,SmallGrp small-order formula
+248,12,SmallGrp lists
+249,1,SmallGrp small-order formula
+250,15,SmallGrp lists
+251,1,SmallGrp small-order formula
+252,46,SmallGrp lists
+253,2,SmallGrp small-order formula
+254,2,SmallGrp small-order formula
+255,1,SmallGrp small-order formula
+256,56092,SmallGrp lists
+257,1,SmallGrp small-order formula
+258,6,SmallGrp small-order formula
+259,1,SmallGrp small-order formula
+260,15,SmallGrp lists
+261,2,SmallGrp small-order formula
+262,2,SmallGrp small-order formula
+263,1,SmallGrp small-order formula
+264,39,SmallGrp lists
+265,1,SmallGrp small-order formula
+266,4,SmallGrp small-order formula
+267,1,SmallGrp small-order formula
+268,4,SmallGrp small-order formula
+269,1,SmallGrp small-order formula
+270,30,SmallGrp lists
+271,1,SmallGrp small-order formula
+272,54,SmallGrp lists
+273,5,SmallGrp small-order formula
+274,2,SmallGrp small-order formula
+275,4,SmallGrp small-order formula
+276,10,SmallGrp lists
+277,1,SmallGrp small-order formula
+278,2,SmallGrp small-order formula
+279,4,SmallGrp small-order formula
+280,40,SmallGrp lists
+281,1,SmallGrp small-order formula
+282,4,SmallGrp small-order formula
+283,1,SmallGrp small-order formula
+284,4,SmallGrp small-order formula
+285,2,SmallGrp small-order formula
+286,4,SmallGrp small-order formula
+287,1,SmallGrp small-order formula
+288,1045,SmallGrp lists
+289,2,SmallGrp small-order formula
+290,4,SmallGrp small-order formula
+291,2,SmallGrp small-order formula
+292,5,SmallGrp small-order formula
+293,1,SmallGrp small-order formula
+294,23,SmallGrp lists
+295,1,SmallGrp small-order formula
+296,14,SmallGrp lists
+297,5,SmallGrp lists
+298,2,SmallGrp small-order formula
+299,1,SmallGrp small-order formula
+300,49,SmallGrp lists
+301,2,SmallGrp small-order formula
+302,2,SmallGrp small-order formula
+303,1,SmallGrp small-order formula
+304,42,SmallGrp lists
+305,2,SmallGrp small-order formula
+306,10,SmallGrp lists
+307,1,SmallGrp small-order formula
+308,9,SmallGrp lists
+309,2,SmallGrp small-order formula
+310,6,SmallGrp small-order formula
+311,1,SmallGrp small-order formula
+312,61,SmallGrp lists
+313,1,SmallGrp small-order formula
+314,2,SmallGrp small-order formula
+315,4,SmallGrp lists
+316,4,SmallGrp small-order formula
+317,1,SmallGrp small-order formula
+318,4,SmallGrp small-order formula
+319,1,SmallGrp small-order formula
+320,1640,SmallGrp lists
+321,1,SmallGrp small-order formula
+322,4,SmallGrp small-order formula
+323,1,SmallGrp small-order formula
+324,176,SmallGrp lists
+325,2,SmallGrp small-order formula
+326,2,SmallGrp small-order formula
+327,2,SmallGrp small-order formula
+328,15,SmallGrp lists
+329,1,SmallGrp small-order formula
+330,12,SmallGrp lists
+331,1,SmallGrp small-order formula
+332,4,SmallGrp small-order formula
+333,5,SmallGrp small-order formula
+334,2,SmallGrp small-order formula
+335,1,SmallGrp small-order formula
+336,228,SmallGrp lists
+337,1,SmallGrp small-order formula
+338,5,SmallGrp small-order formula
+339,1,SmallGrp small-order formula
+340,15,SmallGrp lists
+341,1,SmallGrp small-order formula
+342,18,SmallGrp lists
+343,5,SmallGrp small-order formula
+344,12,SmallGrp lists
+345,1,SmallGrp small-order formula
+346,2,SmallGrp small-order formula
+347,1,SmallGrp small-order formula
+348,12,SmallGrp lists
+349,1,SmallGrp small-order formula
+350,10,SmallGrp lists
+351,14,SmallGrp lists
+352,195,SmallGrp lists
+353,1,SmallGrp small-order formula
+354,4,SmallGrp small-order formula
+355,2,SmallGrp small-order formula
+356,5,SmallGrp small-order formula
+357,2,SmallGrp small-order formula
+358,2,SmallGrp small-order formula
+359,1,SmallGrp small-order formula
+360,162,SmallGrp lists
+361,2,SmallGrp small-order formula
+362,2,SmallGrp small-order formula
+363,3,SmallGrp small-order formula
+364,11,SmallGrp lists
+365,1,SmallGrp small-order formula
+366,6,SmallGrp small-order formula
+367,1,SmallGrp small-order formula
+368,42,SmallGrp lists
+369,2,SmallGrp small-order formula
+370,4,SmallGrp small-order formula
+371,1,SmallGrp small-order formula
+372,15,SmallGrp lists
+373,1,SmallGrp small-order formula
+374,4,SmallGrp small-order formula
+375,7,SmallGrp lists
+376,12,SmallGrp lists
+377,1,SmallGrp small-order formula
+378,60,SmallGrp lists
+379,1,SmallGrp small-order formula
+380,11,SmallGrp lists
+381,2,SmallGrp small-order formula
+382,2,SmallGrp small-order formula
+383,1,SmallGrp small-order formula
+384,20169,SmallGrp lists
+385,2,SmallGrp small-order formula
+386,2,SmallGrp small-order formula
+387,4,SmallGrp small-order formula
+388,5,SmallGrp small-order formula
+389,1,SmallGrp small-order formula
+390,12,SmallGrp lists
+391,1,SmallGrp small-order formula
+392,44,SmallGrp lists
+393,1,SmallGrp small-order formula
+394,2,SmallGrp small-order formula
+395,1,SmallGrp small-order formula
+396,30,SmallGrp lists
+397,1,SmallGrp small-order formula
+398,2,SmallGrp small-order formula
+399,5,SmallGrp small-order formula
+400,221,SmallGrp lists
+401,1,SmallGrp small-order formula
+402,6,SmallGrp small-order formula
+403,1,SmallGrp small-order formula
+404,5,SmallGrp small-order formula
+405,16,SmallGrp lists
+406,6,SmallGrp small-order formula
+407,1,SmallGrp small-order formula
+408,46,SmallGrp lists
+409,1,SmallGrp small-order formula
+410,6,SmallGrp small-order formula
+411,1,SmallGrp small-order formula
+412,4,SmallGrp small-order formula
+413,1,SmallGrp small-order formula
+414,10,SmallGrp lists
+415,1,SmallGrp small-order formula
+416,235,SmallGrp lists
+417,2,SmallGrp small-order formula
+418,4,SmallGrp small-order formula
+419,1,SmallGrp small-order formula
+420,41,SmallGrp lists
+421,1,SmallGrp small-order formula
+422,2,SmallGrp small-order formula
+423,2,SmallGrp small-order formula
+424,14,SmallGrp lists
+425,2,SmallGrp small-order formula
+426,4,SmallGrp small-order formula
+427,1,SmallGrp small-order formula
+428,4,SmallGrp small-order formula
+429,2,SmallGrp small-order formula
+430,4,SmallGrp small-order formula
+431,1,SmallGrp small-order formula
+432,775,SmallGrp lists
+433,1,SmallGrp small-order formula
+434,4,SmallGrp small-order formula
+435,1,SmallGrp small-order formula
+436,5,SmallGrp small-order formula
+437,1,SmallGrp small-order formula
+438,6,SmallGrp small-order formula
+439,1,SmallGrp small-order formula
+440,51,SmallGrp lists
+441,13,SmallGrp lists
+442,4,SmallGrp small-order formula
+443,1,SmallGrp small-order formula
+444,18,SmallGrp lists
+445,1,SmallGrp small-order formula
+446,2,SmallGrp small-order formula
+447,1,SmallGrp small-order formula
+448,1396,SmallGrp lists
+449,1,SmallGrp small-order formula
+450,34,SmallGrp lists
+451,1,SmallGrp small-order formula
+452,5,SmallGrp small-order formula
+453,2,SmallGrp small-order formula
+454,2,SmallGrp small-order formula
+455,1,SmallGrp small-order formula
+456,54,SmallGrp lists
+457,1,SmallGrp small-order formula
+458,2,SmallGrp small-order formula
+459,5,SmallGrp lists
+460,11,SmallGrp lists
+461,1,SmallGrp small-order formula
+462,12,SmallGrp lists
+463,1,SmallGrp small-order formula
+464,51,SmallGrp lists
+465,4,SmallGrp small-order formula
+466,2,SmallGrp small-order formula
+467,1,SmallGrp small-order formula
+468,55,SmallGrp lists
+469,1,SmallGrp small-order formula
+470,4,SmallGrp small-order formula
+471,2,SmallGrp small-order formula
+472,12,SmallGrp lists
+473,1,SmallGrp small-order formula
+474,6,SmallGrp small-order formula
+475,2,SmallGrp small-order formula
+476,11,SmallGrp lists
+477,2,SmallGrp small-order formula
+478,2,SmallGrp small-order formula
+479,1,SmallGrp small-order formula
+480,1213,SmallGrp lists
+481,1,SmallGrp small-order formula
+482,2,SmallGrp small-order formula
+483,2,SmallGrp small-order formula
+484,12,SmallGrp lists
+485,1,SmallGrp small-order formula
+486,261,SmallGrp lists
+487,1,SmallGrp small-order formula
+488,14,SmallGrp lists
+489,2,SmallGrp small-order formula
+490,10,SmallGrp lists
+491,1,SmallGrp small-order formula
+492,12,SmallGrp lists
+493,1,SmallGrp small-order formula
+494,4,SmallGrp small-order formula
+495,4,SmallGrp lists
+496,42,SmallGrp lists
+497,2,SmallGrp small-order formula
+498,4,SmallGrp small-order formula
+499,1,SmallGrp small-order formula
+500,56,SmallGrp lists
+501,1,SmallGrp small-order formula
+502,2,SmallGrp small-order formula
+503,1,SmallGrp small-order formula
+504,202,SmallGrp lists
+505,2,SmallGrp small-order formula
+506,6,SmallGrp small-order formula
+507,6,SmallGrp small-order formula
+508,4,SmallGrp small-order formula
+509,1,SmallGrp small-order formula
+510,8,SmallGrp lists
+511,1,SmallGrp small-order formula
+512,10494213,SmallGrp layer headers
+513,15,SmallGrp lists
+514,2,SmallGrp small-order formula
+515,1,SmallGrp small-order formula
+516,15,SmallGrp lists
+517,1,SmallGrp small-order formula
+518,4,SmallGrp small-order formula
+519,1,SmallGrp small-order formula
+520,49,SmallGrp lists
+521,1,SmallGrp small-order formula
+522,10,SmallGrp lists
+523,1,SmallGrp small-order formula
+524,4,SmallGrp small-order formula
+525,6,SmallGrp lists
+526,2,SmallGrp small-order formula
+527,1,SmallGrp small-order formula
+528,170,SmallGrp lists
+529,2,SmallGrp small-order formula
+530,4,SmallGrp small-order formula
+531,2,SmallGrp small-order formula
+532,9,SmallGrp lists
+533,1,SmallGrp small-order formula
+534,4,SmallGrp small-order formula
+535,1,SmallGrp small-order formula
+536,12,SmallGrp lists
+537,1,SmallGrp small-order formula
+538,2,SmallGrp small-order formula
+539,2,SmallGrp small-order formula
+540,119,SmallGrp lists
+541,1,SmallGrp small-order formula
+542,2,SmallGrp small-order formula
+543,2,SmallGrp small-order formula
+544,246,SmallGrp lists
+545,1,SmallGrp small-order formula
+546,24,SmallGrp lists
+547,1,SmallGrp small-order formula
+548,5,SmallGrp small-order formula
+549,4,SmallGrp small-order formula
+550,16,SmallGrp lists
+551,1,SmallGrp small-order formula
+552,39,SmallGrp lists
+553,1,SmallGrp small-order formula
+554,2,SmallGrp small-order formula
+555,2,SmallGrp small-order formula
+556,4,SmallGrp small-order formula
+557,1,SmallGrp small-order formula
+558,16,SmallGrp lists
+559,1,SmallGrp small-order formula
+560,180,SmallGrp lists
+561,1,SmallGrp small-order formula
+562,2,SmallGrp small-order formula
+563,1,SmallGrp small-order formula
+564,10,SmallGrp lists
+565,1,SmallGrp small-order formula
+566,2,SmallGrp small-order formula
+567,49,SmallGrp lists
+568,12,SmallGrp lists
+569,1,SmallGrp small-order formula
+570,12,SmallGrp lists
+571,1,SmallGrp small-order formula
+572,11,SmallGrp lists
+573,1,SmallGrp small-order formula
+574,4,SmallGrp small-order formula
+575,2,SmallGrp small-order formula
+576,8681,SmallGrp lists
+577,1,SmallGrp small-order formula
+578,5,SmallGrp small-order formula
+579,2,SmallGrp small-order formula
+580,15,SmallGrp lists
+581,1,SmallGrp small-order formula
+582,6,SmallGrp small-order formula
+583,1,SmallGrp small-order formula
+584,15,SmallGrp lists
+585,4,SmallGrp lists
+586,2,SmallGrp small-order formula
+587,1,SmallGrp small-order formula
+588,66,SmallGrp lists
+589,1,SmallGrp small-order formula
+590,4,SmallGrp small-order formula
+591,1,SmallGrp small-order formula
+592,51,SmallGrp lists
+593,1,SmallGrp small-order formula
+594,30,SmallGrp lists
+595,1,SmallGrp small-order formula
+596,5,SmallGrp small-order formula
+597,2,SmallGrp small-order formula
+598,4,SmallGrp small-order formula
+599,1,SmallGrp small-order formula
+600,205,SmallGrp lists
+601,1,SmallGrp small-order formula
+602,6,SmallGrp small-order formula
+603,4,SmallGrp small-order formula
+604,4,SmallGrp small-order formula
+605,7,SmallGrp small-order formula
+606,4,SmallGrp small-order formula
+607,1,SmallGrp small-order formula
+608,195,SmallGrp lists
+609,3,SmallGrp small-order formula
+610,6,SmallGrp small-order formula
+611,1,SmallGrp small-order formula
+612,36,SmallGrp lists
+613,1,SmallGrp small-order formula
+614,2,SmallGrp small-order formula
+615,2,SmallGrp small-order formula
+616,35,SmallGrp lists
+617,1,SmallGrp small-order formula
+618,6,SmallGrp small-order formula
+619,1,SmallGrp small-order formula
+620,15,SmallGrp lists
+621,5,SmallGrp lists
+622,2,SmallGrp small-order formula
+623,1,SmallGrp small-order formula
+624,260,SmallGrp lists
+625,15,SmallGrp lists
+626,2,SmallGrp small-order formula
+627,2,SmallGrp small-order formula
+628,5,SmallGrp small-order formula
+629,1,SmallGrp small-order formula
+630,32,SmallGrp lists
+631,1,SmallGrp small-order formula
+632,12,SmallGrp lists
+633,2,SmallGrp small-order formula
+634,2,SmallGrp small-order formula
+635,1,SmallGrp small-order formula
+636,12,SmallGrp lists
+637,2,SmallGrp small-order formula
+638,4,SmallGrp small-order formula
+639,2,SmallGrp small-order formula
+640,21541,SmallGrp lists
+641,1,SmallGrp small-order formula
+642,4,SmallGrp small-order formula
+643,1,SmallGrp small-order formula
+644,9,SmallGrp lists
+645,2,SmallGrp small-order formula
+646,4,SmallGrp small-order formula
+647,1,SmallGrp small-order formula
+648,757,SmallGrp lists
+649,1,SmallGrp small-order formula
+650,10,SmallGrp lists
+651,5,SmallGrp small-order formula
+652,4,SmallGrp small-order formula
+653,1,SmallGrp small-order formula
+654,6,SmallGrp small-order formula
+655,2,SmallGrp small-order formula
+656,53,SmallGrp lists
+657,5,SmallGrp small-order formula
+658,4,SmallGrp small-order formula
+659,1,SmallGrp small-order formula
+660,40,SmallGrp lists
+661,1,SmallGrp small-order formula
+662,2,SmallGrp small-order formula
+663,2,SmallGrp small-order formula
+664,12,SmallGrp lists
+665,1,SmallGrp small-order formula
+666,18,SmallGrp lists
+667,1,SmallGrp small-order formula
+668,4,SmallGrp small-order formula
+669,2,SmallGrp small-order formula
+670,4,SmallGrp small-order formula
+671,1,SmallGrp small-order formula
+672,1280,SmallGrp lists
+673,1,SmallGrp small-order formula
+674,2,SmallGrp small-order formula
+675,17,SmallGrp lists
+676,16,SmallGrp lists
+677,1,SmallGrp small-order formula
+678,4,SmallGrp small-order formula
+679,1,SmallGrp small-order formula
+680,53,SmallGrp lists
+681,1,SmallGrp small-order formula
+682,4,SmallGrp small-order formula
+683,1,SmallGrp small-order formula
+684,51,SmallGrp lists
+685,1,SmallGrp small-order formula
+686,15,SmallGrp lists
+687,2,SmallGrp small-order formula
+688,42,SmallGrp lists
+689,2,SmallGrp small-order formula
+690,8,SmallGrp lists
+691,1,SmallGrp small-order formula
+692,5,SmallGrp small-order formula
+693,4,SmallGrp lists
+694,2,SmallGrp small-order formula
+695,1,SmallGrp small-order formula
+696,44,SmallGrp lists
+697,1,SmallGrp small-order formula
+698,2,SmallGrp small-order formula
+699,1,SmallGrp small-order formula
+700,36,SmallGrp lists
+701,1,SmallGrp small-order formula
+702,62,SmallGrp lists
+703,1,SmallGrp small-order formula
+704,1387,SmallGrp lists
+705,1,SmallGrp small-order formula
+706,2,SmallGrp small-order formula
+707,1,SmallGrp small-order formula
+708,10,SmallGrp lists
+709,1,SmallGrp small-order formula
+710,6,SmallGrp small-order formula
+711,4,SmallGrp small-order formula
+712,15,SmallGrp lists
+713,1,SmallGrp small-order formula
+714,12,SmallGrp lists
+715,2,SmallGrp small-order formula
+716,4,SmallGrp small-order formula
+717,1,SmallGrp small-order formula
+718,2,SmallGrp small-order formula
+719,1,SmallGrp small-order formula
+720,840,SmallGrp lists
+721,1,SmallGrp small-order formula
+722,5,SmallGrp small-order formula
+723,2,SmallGrp small-order formula
+724,5,SmallGrp small-order formula
+725,2,SmallGrp small-order formula
+726,13,SmallGrp lists
+727,1,SmallGrp small-order formula
+728,40,SmallGrp lists
+729,504,SmallGrp lists
+730,4,SmallGrp small-order formula
+731,1,SmallGrp small-order formula
+732,18,SmallGrp lists
+733,1,SmallGrp small-order formula
+734,2,SmallGrp small-order formula
+735,6,SmallGrp lists
+736,195,SmallGrp lists
+737,2,SmallGrp small-order formula
+738,10,SmallGrp lists
+739,1,SmallGrp small-order formula
+740,15,SmallGrp lists
+741,5,SmallGrp small-order formula
+742,4,SmallGrp small-order formula
+743,1,SmallGrp small-order formula
+744,54,SmallGrp lists
+745,1,SmallGrp small-order formula
+746,2,SmallGrp small-order formula
+747,2,SmallGrp small-order formula
+748,11,SmallGrp lists
+749,1,SmallGrp small-order formula
+750,39,SmallGrp lists
+751,1,SmallGrp small-order formula
+752,42,SmallGrp lists
+753,1,SmallGrp small-order formula
+754,4,SmallGrp small-order formula
+755,2,SmallGrp small-order formula
+756,189,SmallGrp lists
+757,1,SmallGrp small-order formula
+758,2,SmallGrp small-order formula
+759,2,SmallGrp small-order formula
+760,39,SmallGrp lists
+761,1,SmallGrp small-order formula
+762,6,SmallGrp small-order formula
+763,1,SmallGrp small-order formula
+764,4,SmallGrp small-order formula
+765,2,SmallGrp lists
+766,2,SmallGrp small-order formula
+767,1,SmallGrp small-order formula
+768,1090235,SmallGrp layers 3 and 4
+769,1,SmallGrp small-order formula
+770,12,SmallGrp lists
+771,1,SmallGrp small-order formula
+772,5,SmallGrp small-order formula
+773,1,SmallGrp small-order formula
+774,16,SmallGrp lists
+775,4,SmallGrp small-order formula
+776,15,SmallGrp lists
+777,5,SmallGrp small-order formula
+778,2,SmallGrp small-order formula
+779,1,SmallGrp small-order formula
+780,53,SmallGrp lists
+781,1,SmallGrp small-order formula
+782,4,SmallGrp small-order formula
+783,5,SmallGrp lists
+784,172,SmallGrp lists
+785,1,SmallGrp small-order formula
+786,4,SmallGrp small-order formula
+787,1,SmallGrp small-order formula
+788,5,SmallGrp small-order formula
+789,1,SmallGrp small-order formula
+790,4,SmallGrp small-order formula
+791,2,SmallGrp small-order formula
+792,137,SmallGrp lists
+793,1,SmallGrp small-order formula
+794,2,SmallGrp small-order formula
+795,1,SmallGrp small-order formula
+796,4,SmallGrp small-order formula
+797,1,SmallGrp small-order formula
+798,24,SmallGrp lists
+799,1,SmallGrp small-order formula
+800,1211,SmallGrp lists
+801,2,SmallGrp small-order formula
+802,2,SmallGrp small-order formula
+803,1,SmallGrp small-order formula
+804,15,SmallGrp lists
+805,1,SmallGrp small-order formula
+806,4,SmallGrp small-order formula
+807,1,SmallGrp small-order formula
+808,14,SmallGrp lists
+809,1,SmallGrp small-order formula
+810,113,SmallGrp lists
+811,1,SmallGrp small-order formula
+812,16,SmallGrp lists
+813,2,SmallGrp small-order formula
+814,4,SmallGrp small-order formula
+815,1,SmallGrp small-order formula
+816,205,SmallGrp lists
+817,1,SmallGrp small-order formula
+818,2,SmallGrp small-order formula
+819,11,SmallGrp lists
+820,20,SmallGrp lists
+821,1,SmallGrp small-order formula
+822,4,SmallGrp small-order formula
+823,1,SmallGrp small-order formula
+824,12,SmallGrp lists
+825,5,SmallGrp lists
+826,4,SmallGrp small-order formula
+827,1,SmallGrp small-order formula
+828,30,SmallGrp lists
+829,1,SmallGrp small-order formula
+830,4,SmallGrp small-order formula
+831,2,SmallGrp small-order formula
+832,1630,SmallGrp lists
+833,2,SmallGrp small-order formula
+834,6,SmallGrp small-order formula
+835,1,SmallGrp small-order formula
+836,9,SmallGrp lists
+837,13,SmallGrp lists
+838,2,SmallGrp small-order formula
+839,1,SmallGrp small-order formula
+840,186,SmallGrp lists
+841,2,SmallGrp small-order formula
+842,2,SmallGrp small-order formula
+843,1,SmallGrp small-order formula
+844,4,SmallGrp small-order formula
+845,2,SmallGrp small-order formula
+846,10,SmallGrp lists
+847,2,SmallGrp small-order formula
+848,51,SmallGrp lists
+849,2,SmallGrp small-order formula
+850,10,SmallGrp lists
+851,1,SmallGrp small-order formula
+852,10,SmallGrp lists
+853,1,SmallGrp small-order formula
+854,4,SmallGrp small-order formula
+855,5,SmallGrp lists
+856,12,SmallGrp lists
+857,1,SmallGrp small-order formula
+858,12,SmallGrp lists
+859,1,SmallGrp small-order formula
+860,11,SmallGrp lists
+861,2,SmallGrp small-order formula
+862,2,SmallGrp small-order formula
+863,1,SmallGrp small-order formula
+864,4725,SmallGrp lists
+865,1,SmallGrp small-order formula
+866,2,SmallGrp small-order formula
+867,3,SmallGrp small-order formula
+868,9,SmallGrp lists
+869,1,SmallGrp small-order formula
+870,8,SmallGrp lists
+871,1,SmallGrp small-order formula
+872,14,SmallGrp lists
+873,4,SmallGrp small-order formula
+874,4,SmallGrp small-order formula
+875,5,SmallGrp lists
+876,18,SmallGrp lists
+877,1,SmallGrp small-order formula
+878,2,SmallGrp small-order formula
+879,1,SmallGrp small-order formula
+880,221,SmallGrp lists
+881,1,SmallGrp small-order formula
+882,68,SmallGrp lists
+883,1,SmallGrp small-order formula
+884,15,SmallGrp lists
+885,1,SmallGrp small-order formula
+886,2,SmallGrp small-order formula
+887,1,SmallGrp small-order formula
+888,61,SmallGrp lists
+889,2,SmallGrp small-order formula
+890,4,SmallGrp small-order formula
+891,15,SmallGrp lists
+892,4,SmallGrp small-order formula
+893,1,SmallGrp small-order formula
+894,4,SmallGrp small-order formula
+895,1,SmallGrp small-order formula
+896,19349,SmallGrp lists
+897,2,SmallGrp small-order formula
+898,2,SmallGrp small-order formula
+899,1,SmallGrp small-order formula
+900,150,SmallGrp lists
+901,1,SmallGrp small-order formula
+902,4,SmallGrp small-order formula
+903,7,SmallGrp small-order formula
+904,15,SmallGrp lists
+905,2,SmallGrp small-order formula
+906,6,SmallGrp small-order formula
+907,1,SmallGrp small-order formula
+908,4,SmallGrp small-order formula
+909,2,SmallGrp small-order formula
+910,8,SmallGrp lists
+911,1,SmallGrp small-order formula
+912,222,SmallGrp lists
+913,1,SmallGrp small-order formula
+914,2,SmallGrp small-order formula
+915,4,SmallGrp small-order formula
+916,5,SmallGrp small-order formula
+917,1,SmallGrp small-order formula
+918,30,SmallGrp lists
+919,1,SmallGrp small-order formula
+920,39,SmallGrp lists
+921,2,SmallGrp small-order formula
+922,2,SmallGrp small-order formula
+923,1,SmallGrp small-order formula
+924,34,SmallGrp lists
+925,2,SmallGrp small-order formula
+926,2,SmallGrp small-order formula
+927,4,SmallGrp small-order formula
+928,235,SmallGrp lists
+929,1,SmallGrp small-order formula
+930,18,SmallGrp lists
+931,2,SmallGrp small-order formula
+932,5,SmallGrp small-order formula
+933,1,SmallGrp small-order formula
+934,2,SmallGrp small-order formula
+935,2,SmallGrp small-order formula
+936,222,SmallGrp lists
+937,1,SmallGrp small-order formula
+938,4,SmallGrp small-order formula
+939,2,SmallGrp small-order formula
+940,11,SmallGrp lists
+941,1,SmallGrp small-order formula
+942,6,SmallGrp small-order formula
+943,1,SmallGrp small-order formula
+944,42,SmallGrp lists
+945,13,SmallGrp lists
+946,4,SmallGrp small-order formula
+947,1,SmallGrp small-order formula
+948,15,SmallGrp lists
+949,1,SmallGrp small-order formula
+950,10,SmallGrp lists
+951,1,SmallGrp small-order formula
+952,42,SmallGrp lists
+953,1,SmallGrp small-order formula
+954,10,SmallGrp lists
+955,2,SmallGrp small-order formula
+956,4,SmallGrp small-order formula
+957,1,SmallGrp small-order formula
+958,2,SmallGrp small-order formula
+959,1,SmallGrp small-order formula
+960,11394,SmallGrp lists
+961,2,SmallGrp small-order formula
+962,4,SmallGrp small-order formula
+963,2,SmallGrp small-order formula
+964,5,SmallGrp small-order formula
+965,1,SmallGrp small-order formula
+966,12,SmallGrp lists
+967,1,SmallGrp small-order formula
+968,42,SmallGrp lists
+969,2,SmallGrp small-order formula
+970,4,SmallGrp small-order formula
+971,1,SmallGrp small-order formula
+972,900,SmallGrp lists
+973,1,SmallGrp small-order formula
+974,2,SmallGrp small-order formula
+975,6,SmallGrp lists
+976,51,SmallGrp lists
+977,1,SmallGrp small-order formula
+978,6,SmallGrp small-order formula
+979,2,SmallGrp small-order formula
+980,34,SmallGrp lists
+981,5,SmallGrp small-order formula
+982,2,SmallGrp small-order formula
+983,1,SmallGrp small-order formula
+984,46,SmallGrp lists
+985,1,SmallGrp small-order formula
+986,4,SmallGrp small-order formula
+987,2,SmallGrp small-order formula
+988,11,SmallGrp lists
+989,1,SmallGrp small-order formula
+990,30,SmallGrp lists
+991,1,SmallGrp small-order formula
+992,196,SmallGrp lists
+993,2,SmallGrp small-order formula
+994,6,SmallGrp small-order formula
+995,1,SmallGrp small-order formula
+996,10,SmallGrp lists
+997,1,SmallGrp small-order formula
+998,2,SmallGrp small-order formula
+999,15,SmallGrp lists
+1000,199,SmallGrp lists
+1001,1,SmallGrp small-order formula
+1002,4,SmallGrp small-order formula
+1003,1,SmallGrp small-order formula
+1004,4,SmallGrp small-order formula
+1005,2,SmallGrp small-order formula
+1006,2,SmallGrp small-order formula
+1007,1,SmallGrp small-order formula
+1008,954,SmallGrp lists
+1009,1,SmallGrp small-order formula
+1010,6,SmallGrp small-order formula
+1011,2,SmallGrp small-order formula
+1012,13,SmallGrp lists
+1013,1,SmallGrp small-order formula
+1014,23,SmallGrp lists
+1015,2,SmallGrp small-order formula
+1016,12,SmallGrp layers 3 and 4
+1017,2,SmallGrp small-order formula
+1018,2,SmallGrp small-order formula
+1019,1,SmallGrp small-order formula
+1020,37,SmallGrp lists
+1021,1,SmallGrp small-order formula
+1022,4,SmallGrp small-order formula
+1023,2,SmallGrp small-order formula
+1024,49487367289,GRPS1024 ranks

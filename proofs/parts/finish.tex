@@ -1,0 +1,178 @@
+\section{Putting the counts together}\label{finish}
+
+Let $\mathcal M(m)$ be the sum of $g(n)$ over $n<2^m$ with nontrivial
+odd part. By Lemma~\ref{lower}, our remaining target for $m\ge11$ is
+\begin{equation}\label{goal}
+               \mathcal M(m)+\sum_{i=0}^{m-2} A_i<L_m .
+\end{equation}
+Use $P_0(b)=A_b$ for $b\le10$ and $P_0(b)=2^{\ceil{P(b)}}$ otherwise.
+
+\subsection{Finite range}
+
+For $m\le10$ the result follows at once from the counts in \cite{GAP,Burrell}.
+For $m=0$ there is only the trivial group.
+\begin{center}
+\small
+\begin{tabular}{rrrr@{\qquad}rrrr}
+\toprule
+$m$ & $\max_{n<2^m}g(n)$ & $S_m$ & $A_m$ &
+$m$ & $\max_{n<2^m}g(n)$ & $S_m$ & $A_m$\\
+\midrule
+1&1&1&1&6&52&319&267\\
+2&1&3&2&7&267&1268&2328\\
+3&2&9&5&8&2328&7012&56092\\
+4&5&28&14&9&56092&92804&10494213\\
+5&15&93&51&10&10494213&11759892&49487367289\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For every $11\le m\le109$ use the following upper sum. For each
+$2\le s\le m$ put $b=m-s$. Use every integer $j$ in \eqref{jrange}
+and put $z=s-j$. These parameters cover the groups with $|O_2(G)|=2^b$,
+quotient order $2^jk$ and odd $3\le k<2^z$.
+
+\paragraph{For $s\le8$.}
+For each such odd $k$, use the contribution
+\begin{equation}\label{fine}
+ h(j,k)\Psi(b)^j\left(
+ D(b,k)2^{bB(j)}+\sum_{t=0}^{b-2}P_0(b-t)
+ \max_{t<d<b}\{D(d,k)2^{(b-d+t)B(j)}\}\right).
+\end{equation}
+Indeed the elementary abelian kernel accounts for the first term.
+In all other cases $t<d<b$, since $t=d$ would supply a generating set
+of central involutions. The subgroup of $\Z(N)[2]$ lifting a basis of the
+image in $V$ is a direct factor $C_2^t$. Projection onto the image followed
+by a linear section gives a retraction. Thus there are at most $P_0(b-t)$
+possible kernels for a given $t$. Apply Proposition~\ref{fixed}.
+
+\paragraph{For $s>8$.}
+For the entire interval of odd $k$ use
+\begin{equation}\label{bulk}
+          P_0(b)\Psi(b)^j\,2^{\ceil{3bz/4}}\,H(b,j,z).
+\end{equation}
+Here $H$ bounds the sum over possible quotients weighted by the cohomology
+cost of lifting through $N$. This follows from Proposition~\ref{fixed},
+$D(d,k)\le k^{3b/4}$ and the alternative cost following \eqref{relation}.
+Use the first applicable rule.
+\begin{enumerate}[label=(\arabic*)]
+\item If $s\le18$ or $z\le8$, take
+$H=2^{bB(j)}\sum_{3\le k<2^z,\,k\text{ odd}}h(j,k)$.
+\item If $s\le42$, define
+\[
+ \rho(z)=\max\left(\{0\}\cup
+ \left\{\frac{F_0(e,l)}e-\frac{19e}{24}:
+       1\le l\le e,\ 3^e\le2^z\right\}\right).
+\]
+Use $H=2^{\ceil{E}}$ with
+\[
+ E=3s+\frac{s^2-j^2}{2}+z\rho(z)
+      +\max_{l}\{F_0(j,l)+bR_2(j,l)\}.
+\]
+Here $1\le l\le j$ when $j>0$ and $l=0$ when $j=0$.
+Indeed use the sharper action bound in Lemma~\ref{rankcost} with
+$w(\Gamma)=bR_2(j,l_2)$. For odd $p$,
+$(\log p)F_0(e_p,l_p)-x_p^2/2\le x_p\rho(z)$ since $\log p>19/12$.
+For the prime two, the quotient count and lifting cost use the same rank.
+\item Otherwise take $H=2^{\ceil{E}}$ with
+\[
+ E=3s+\frac{s^2}{2}\max(1,s/60)+j^3/8+18z^3/361+bB(j).
+\]
+This is Lemma~\ref{rankcost} and \eqref{easycost}.
+\end{enumerate}
+
+Add the contributions \eqref{fine} and \eqref{bulk} and
+$\sum_{i=0}^{m-2}P_0(i)$, calling the result $U(m)$.
+The code in \fn{scripts/compare.py} verifies $U(m)<L_m$ by exact
+integers throughout the finite range. Here are the three least margins,
+with the logarithms rounded. The final column gives the parameters of
+the largest contribution in the upper estimate.
+\begin{center}
+\begin{tabular}{rrrrl}
+\toprule
+$m$ & $\log U(m)$ & $\log L_m$ & difference & $(b,j,k)$\\
+\midrule
+11 &50.59737&50.65552&0.05815&$(4,3,15)$\\
+17 &242.60284&242.73164&0.12880&$(0,1,\text{all admissible }k)$\\
+14 &122.07003&122.70788&0.63786&$(11,1,3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example at $m=11$ the two integers are $1703436814552220$ and
+$1773495111926582$. The upper estimate has deliberately counted many
+isomorphism types several times.
+
+The largest summand at $m=11$ shows why the finite matrix count is useful.
+For $(b,j,k)=(4,3,15)$ one has $h(3,15)=47$ and the two counts inside
+\eqref{psiformula} before taking a square root are $28$ and $897$.
+Thus $\Psi(4)=30$. This term of \eqref{fine} is $969706045440000$.
+Replacing $30$ by the uniform estimate $2^{4^2/4+4}=256$ multiplies it
+by $(256/30)^3$, making the single term larger than $L_{11}$.
+
+\subsection{Exponents from 110 onward}
+
+Theorem~\ref{powers} and the small table give $\log A_b\le P(b)+3$
+for every $b\ge0$. Fix $b$ and $s=m-b\ge2$. By \eqref{overall}
+and Proposition~\ref{fixed} with $W=2^{b^2/4+b}$, all groups contributing
+to $\mathcal M(m)$ at this $b$ have count with logarithm at most
+\begin{equation}\label{tailb}
+ P(b)+3+\frac{18s^3}{361}+\frac{s^2}2\max(1,s/60)+3s
+       +\frac14 jb^2+\frac12 bj^2+\frac34(s+j)b ,
+\end{equation}
+where we may take the largest $j$ in \eqref{jrange}. Indeed the last
+three terms bound the cost per quotient, and \eqref{overall} already
+counts all quotients.
+
+We show that \eqref{tailb} is below $Q(m)-m/4$.
+Let $D_0$ be the latter quantity minus \eqref{tailb}, and
+$c=2/27-18/361>3/125$. For $s\le60$ use $j\le(2s-1)/3$ in the
+coefficient of $b$. Expansion gives
+\[
+ \frac{D_0}{s}\ge
+ \frac{2s/9-j/4-11/45}{s}\,b^2
+ -\frac{35}{18}b+cs^2-\frac{17}{18}s-\frac{13}4-\frac3s .
+\]
+The two terms $cs^2-17s/18$ exceed $-10$ by completing the square.
+If $2\le s\le14$, the coefficient of $b^2$ is at least $7/300$ by
+$j\le\min(s-2,(2s-1)/3)$, and $b\ge96$. The first two terms together
+exceed 28. If $15\le s\le60$, the coefficient is at least $2/45$,
+and $b\ge50$. Now the first two terms exceed $13.8$, enough again.
+For $s\ge60$, relaxing to $j\le2s/3$ gives
+\[
+ \frac{D_0}{s}\ge
+ \frac{b^2}{20}-\frac{13b}{6}
+ +(c-1/120)s^2-\frac{4s}{9}-\frac{13}4-\frac3s .
+\]
+The part depending on $s$ is increasing and exceeds 27 at $s=60$.
+The quadratic in $b$ is bounded below by $-845/36$. This proves the claim.
+
+Finally, $\log A_i\le P(m-2)+3$ for $0\le i\le m-2$, by monotonicity
+of $P$ from 2 onward and the values at 0 and 1. Direct expansion gives
+\[
+ Q(m)-m/4-P(m-2)-3=\frac{m^2}{5}-\frac{349m}{180}
+                   +\frac{16}{27}+\frac45-3>0
+\]
+for $m\ge110$. Each of the two sums on the left of \eqref{goal} is
+therefore below $(m-1)2^{Q(m)-m/4}<2^{Q(m)}$.
+Lemma~\ref{lower} proves \eqref{goal} and completes Theorem~\ref{main}.
+\hfill$\square$
+
+\paragraph{Reproduction.}
+The \href{https://github.com/spiderduckpig/dyadic-group-counts}{accompanying repository}
+contains the inputs, source code and a second implementation of the
+finite checks. From its root run
+\begin{verbatim}
+uv run --locked scripts/check_proof.py
+\end{verbatim}
+The files
+\path{data/binary_states.csv}, \path{data/binary_moments.csv} and
+\path{data/comparison.csv} record the resulting bounds.
+Only group counts through order 1024 enter the primary comparison.
+The comparison program checks the digest of \path{data/order_counts.csv}.
+The optional program
+\fn{scripts/check_sources.py} compares the inputs with the GAP
+Small Groups Library, the order-1024 rank intervals and the finite
+simple-group list. The data agree with \cite{OEIS}. The second
+implementation checks the binary bounds and the contributions to
+the mixed-order sums separately. It uses a forward sieve over group
+orders in place of the recursion of Section~\ref{smallquot}.

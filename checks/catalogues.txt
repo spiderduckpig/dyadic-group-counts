@@ -1,0 +1,8 @@
+Burrell GRPS1024 rank totals [1, 9121, 780707, 8055007, 745221348, 48006401770, 726896356, 2965, 13, 1]
+GAP CTblLib 1.3.8, simple groups through 2^18: 41
+Orders counted from GAP group lists 287
+Orders checked via the GAP rules with at most three factors 733
+Orders checked via GAP layers 3 and 4 2
+order_counts.csv f5feb7f60315f3bcf82f60ae13c18a852d2146f5d8a7479a84f95944585f87d2
+simple_orders.csv 316f1abf3a0cc6ac6eae2a65b193d04c2eec3e2896b901c5ff5707d8c0905951
+All three catalogues agree with the inputs.

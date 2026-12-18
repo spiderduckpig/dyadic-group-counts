@@ -1,0 +1,118 @@
+\section{The comparison and its lower bound}
+
+Let $A_m=g(2^m)$ and $S_m=\sum_{1\le n<2^m}g(n)$. Throughout, $\log$ has
+base two, $m$ is a nonnegative integer and orders are positive integers.
+We use $x_+=\max(x,0)$ and take empty sums to be zero and empty products one.
+For convenience put
+\[
+ B(d)=\binom{d+1}{2},\qquad P(b)=\frac{2b^3}{27}-\frac{b^2}{5},
+ \qquad Q(m)=\frac{2m^3}{27}-\frac{4m^2}{9}.
+\]
+
+\begin{theorem}\label{main}
+For $n\le 2^m$, $g(n)\le A_m$. Equality holds exactly when
+$n=2^m$ or $(n,m)=(1,1)$. Moreover $S_m<A_m$ for $m=0$ and for every $m\ge 7$,
+$S_1=A_1$, and $S_m>A_m$ for $2\le m\le 6$.
+\end{theorem}
+
+\begin{theorem}\label{powers}
+For every integer $b\ge11$ we have $A_b\le 2^{P(b)}$.
+\end{theorem}
+
+\paragraph{Context.}
+Theorem~\ref{main} answers Erd\H{o}s problem 1160 \cite{Bloom} and the sum
+comparison in Question 22.18 of Blackburn, Neumann and Venkataraman
+\cite[pp.~264--265]{BNV}. They record the result for odd $n$ and $m\ge3619$
+attributed to Pantelidakis and suggest the cutoff seven. The classical
+asymptotics for prime powers and the global estimate of Pyber
+\cite{Higman,Sims,Pyber} leave a difficulty when the 2-part of $n$ is close to $2^m$.
+Su and Xia \cite{SX} and Li and Qiao \cite{LQ} obtain the comparisons
+for sufficiently large exponents, together with considerably sharper
+asymptotic information on 2-groups.
+
+Guillabert and Camelo \cite{GC} give a pointwise argument for all
+exponents. Meng \cite{Meng} states the sum comparison with the same
+optimal threshold, as well as stronger majority and ratio estimates.
+Our purpose is to give another proof of Theorem~\ref{main}.
+Neither comparison is assumed below.
+
+\paragraph{Method.}
+There are two main estimates. First, we adapt the central extension
+method of Su and Xia \cite[Sections 4--5]{SX}. Their bound for an
+annihilator of a cohomology class passes to an exterior algebra.
+In characteristic two we retain the squares and compute the nullity
+of multiplication of quadrics by a space of linear forms. The resulting
+bound applies even to a line or a plane of linear forms. Both dimensions
+matter in the finite range, as shown in Section~\ref{small}.
+Together with a count of orbits of pairs of quadrics, this bounds
+$A_b$ directly. Guillabert and Camelo \cite[Lemma 6.2]{GC} and
+Meng \cite[Section 3]{Meng} also use moments, in their case to compare
+counts at different orders by marking several central generators at once.
+We use their first-layer rank estimate
+\cite[Lemma 6.4]{GC}, \cite[Lemma 2.1]{Meng} and give a proof of the
+form we need in Lemma~\ref{caplemma}.
+
+Second, for the normal 2-core we use the normalization of outer actions
+along a series as in \cite[Lemma 7.21]{GC} and \cite[Lemma 5.3]{Meng}.
+At a step of index two the square of the next image is already specified.
+Bounding the size of this fibre reduces the leading cost per step to
+$b^2/4$ bits for a core of order $2^b$. Section~\ref{extensions} proves
+this bound, including an integer version for small $b$. We can then use
+one extension estimate for all odd parts, including three.
+
+\paragraph{Why the preceding power can be removed.}
+The exponent $P(m-1)$ eventually exceeds $Q(m)$, so Theorem~\ref{powers}
+alone cannot pay for the summand $A_{m-1}$ using the usual class-two
+lower bound. By Krull--Remak--Schmidt the map $U\mapsto U\times C_2$ is
+injective on isomorphism classes. Its image at order $2^m$ consists
+exactly of the groups having a direct factor $C_2$. It therefore suffices to
+exhibit enough groups \emph{without} such a factor to cover the remaining
+summands.
+
+\begin{lemma}\label{lower}
+Let $G_i=|\GL_i(2)|=\prod_{j=0}^{i-1}(2^i-2^j)$, including $G_0=1$.
+Write $F(D,w)=\prod_{j=0}^{w-1}(2^D-2^j)$ for $D\ge w$, and zero otherwise.
+For $m\ge2$,
+\begin{equation}\label{lo}
+ A_m-A_{m-1}\ge L_m :=
+ \sum_{\substack{d+w=m\\d,w\ge1}}
+ \ceil{\frac{\pos{F(B(d),w)-(2^d-1)F(B(d-1),w)}}{G_dG_w}} .
+\end{equation}
+For $m\ge 60$ we have $L_m>2^{Q(m)+1}$.
+\end{lemma}
+\begin{proof}
+For $V=\F_2^d$ and $W=\F_2^w$ choose an array of $B(d)$ vectors spanning $W$.
+Place them in the upper triangle, including the diagonal, of a bilinear map
+$f:V\times V\to W$, with zeros below. The law
+\[
+ (v,u)(v',u')=(v+v',u+u'+f(v,v'))
+\]
+defines a group by bilinearity. Its squares and commutators on the chosen
+lifts of a basis give the array. The Frattini subgroup is $W$, central and
+elementary abelian, and the Frattini quotient is $V$.
+In a fixed abstract group, bases of these characteristic sections determine
+the array, since changing a lift by a central involution leaves squares
+and commutators unchanged. Each isomorphism type thus occurs at most $G_dG_w$
+times. This direction of the argument needs no construction of an isomorphism
+from a change of coordinates.
+
+A direct factor of order two gives a central involution with nonzero image
+$v$ in $V$. In a basis starting with $v$ its square and all its commutators
+are zero. Changing basis acts invertibly on quadratic maps $V\to W$,
+whose diagonal and polar entries are exactly the arrays. Their span is the
+span of all values of the quadratic map. Hence the number of spanning arrays
+with this defect for a specified $v$ is $F(B(d-1),w)$. A union bound proves
+\eqref{lo}, since different $d$ give disjoint families.
+
+Take $d=\floor{2m/3}$ and $w=m-d$. Then $wB(d)-d^2-w^2-Q(m)$ equals
+$0,m/3-26/27,2m/9-7/27$ for residues $0,1,2$ respectively.
+Of all $2^{wB(d)}$ arrays, the proportion lost to failure to span is at most
+$2^{w-B(d)}$, by testing linear functionals. The proportion lost to a bad
+direction is at most $2^{-d(w-1)}$. For $m\ge60$ their sum is less than
+$1/2$, whereas $G_i\le 2^{i^2-1}$ for $i\ge1$. This proves the last claim.
+\end{proof}
+
+We prove Theorem~\ref{powers} next. Sections \ref{extensions}--\ref{finish}
+bound the groups with nontrivial odd part and complete Theorem~\ref{main}.
+For a finite $p$-group $Y$, its rank $d(Y)$ below means its minimum number of
+generators, equivalently $\dim_{\F_p}Y/\Phi(Y)$.

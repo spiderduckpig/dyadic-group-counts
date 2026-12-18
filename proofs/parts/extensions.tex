@@ -1,0 +1,215 @@
+\section{Extensions by a quotient with odd part}\label{extensions}
+
+Write $O_2(G)$ for the largest normal 2-subgroup. For any group with
+nontrivial odd part set
+\[
+ N=O_2(G),\qquad |N|=2^b,\qquad \Gamma=G/N,\qquad
+ |\Gamma|=2^jk,\qquad k>1\text{ odd}.
+\]
+Then $O_2(\Gamma)=1$, by taking preimages. In this section we bound the
+number of ways to extend a fixed $N$ by a fixed $\Gamma$.
+Put $V=N/\Phi(N)$, $d=\dim V$, and
+\[
+ t=\dim\im(\Z(N)[2]\to V),\qquad
+ D(d,k)=\prod_{p^e\parallel k}|\GL_d(2)|_p^e .
+\]
+The subscript $p$ means the $p$-part and $p$ ranges over primes.
+Here $A[2]$ is the subgroup of an abelian group $A$ killed by two.
+
+\begin{proposition}\label{fixed}
+There is an integer $\Psi(b)$ given in \eqref{psiformula} such that
+for either $W=\Psi(b)$ or $W=2^{b^2/4+b}$ the number of extension groups,
+up to abstract isomorphism, is at most
+\begin{equation}\label{extbound}
+                 W^jD(d,k)\,2^{(b-d+t)B(j)}.
+\end{equation}
+Also $D(d,k)\le k^{3d/4}$.
+\end{proposition}
+
+\subsection{Factor systems}
+
+For any fixed outer action $\Gamma\to\Out(N)$ the number of extensions
+is at most $|H^2(\Gamma,\Z(N))|$. Indeed if one extension exists, choose
+lifts in every other extension inducing the same automorphisms of $N$,
+by adjusting the lifts by elements of $N$. The factor systems then differ
+by central 2-cocycles, and changes of lifts by central elements identify
+coboundaries. Conjugating the outer action changes the identification of
+the kernel, so it suffices to count outer actions up to conjugacy.
+
+If a finite abelian 2-group $A$ of rank $u=\dim A[2]$ is any
+$\Gamma$-module, then
+\begin{equation}\label{center}
+                |H^2(\Gamma,A)|\le 2^{uB(j)} .
+\end{equation}
+Restriction to a Sylow 2-subgroup $T$ is injective, since corestriction
+after restriction multiplies by the odd index. Work by induction on
+$j=\log|T|$, starting with zero. Choose a central $C\le T$ of order two
+and put $L=T/C$. The spectral sequence gives the bound
+\[
+ |H^2(T,A)|\le
+ |H^2(L,A^C)|\cdot|H^1(L,H^1(C,A))|\cdot|H^2(C,A)^L|.
+\]
+Every subquotient of $A$ has rank at most $u$. For $i=1,2$ the groups
+$H^i(C,A)$ are subquotients killed by two, by the cyclic formulas.
+A 1-cocycle on $L$ is determined by values on at most $j-1$ generators.
+The three factors therefore have logarithms bounded by $uB(j-1)$,
+$u(j-1)$ and $u$, proving \eqref{center}. For $A=\Z(N)$, the kernel
+of $A[2]\to V$ lies in $\Phi(N)$, so $u\le b-d+t$.
+
+We occasionally use the variant
+\begin{equation}\label{relation}
+ R_p(i,l)=B(l)+(l-1)(i-l),\qquad
+ \dim_{\F_p}H^2(P_0,\F_p)\le R_p(i,l)\le B(i)
+\end{equation}
+for a group $P_0$ of order $p^i$ and rank $l$, with trivial coefficients.
+For $P_0=1$ set $R_p(0,0)=0$. Here is a proof of the required
+Schur multiplier bound \cite[inequality (3)]{EW}. Take trivial
+coefficients $D_0=\mathbb Q/\mathbb Z$. While the derived subgroup
+is nontrivial, quotient by a central $C_p$ in it. The rank remains
+$l$. Inflation on $H^2$ from the quotient has kernel of size $p$
+by transgression, since every character kills $C_p$.
+In total degree two the other spectral sequence terms have sizes at
+most $p^l$ and one, using $H^2(C_p,D_0)=0$. Thus each reverse step
+costs a factor at most $p^{l-1}$. For the abelianization of order
+$p^m$, write its cyclic factors as $p^{n_u}$. The commutator pairing
+determines a class because an abelian extension by $D_0$ splits by
+divisibility. Alternating pairings cost at most
+$p^{\sum_{u<v}\min(n_u,n_v)}\le p^{(l-1)m/2}$.
+Hence $\log_p|H^2(P_0,D_0)|\le(l-1)(2i-m)/2$, with $m\ge l$.
+The long exact sequence for multiplication by $p$ on $D_0$ adds at
+most $l$ to this bound for $\dim H^2(P_0,\F_p)$, proving
+\eqref{relation}. For any finite $P_0$-module of order $p^a$,
+a composition series with trivial factors of order $p$ and the long
+exact sequence give an upper bound $p^{aR_p(i,l)}$ on the size of its
+second cohomology. In particular an alternative to the last factor in
+\eqref{extbound} is $2^{bR_2(j,l)}$ when a Sylow 2-subgroup of $\Gamma$
+has minimum generator number $l$.
+
+\subsection{Outer actions}
+
+Let $H=\Out(N)$ and $\pi:H\to\GL(V)$ be the natural map. The corresponding
+kernel in $\Aut(N)$ acts freely on the $2^{d(b-d)}$ lifts of an ordered
+basis of $V$, because each such lift generates $N$. Hence $\ker\pi$ is
+a 2-group and $|H|_p\le|\GL_d(2)|_p$ for odd $p$.
+
+Proceed up a composition series of $\Gamma$. For consecutive terms
+$B_0\triangleleft D_0$, fix the map $\varphi$ on $B_0$. For a chosen
+element of prime order $p$ in $D_0/B_0$, choose a $p$-element lift $x$
+in $D_0$ using a Sylow subgroup of the preimage of the cyclic subgroup.
+All possible images of $x$ induce the prescribed conjugation on
+$\varphi(B_0)$. Thus they lie in $Ch$, where $C=C_H(\varphi(B_0))$ and
+$h$ is one possible image. Since $h$ normalizes $C$, a Sylow $p$-subgroup
+$U$ of $C\langle h\rangle$ containing $h$ satisfies $CU=C\langle h\rangle$.
+Every candidate can therefore be conjugated into $U$ by an element of $C$,
+preserving the map on $B_0$. This costs at most $|U\cap Ch|=|C|_p$
+choices. This normalization is available at each new step after taking one
+representative for each preceding conjugacy class.
+
+For a cyclic odd factor this costs at most $|\GL_d(2)|_p$.
+For a cyclic 2-factor the candidate in $U$ has the specified square
+$\varphi(x^2)$. We shall bound the number of such roots by $W$.
+For a nonabelian simple factor, King's theorem \cite{King} gives a
+generating pair consisting of an involution and an element of odd prime
+order. Two involutions would generate a dihedral group. Choose the odd
+generator first, using the normalization just described. For the involution
+use a 2-element lift and count \emph{all} 2-element roots in $H$ of its
+specified square, with no further conjugation. We shall bound these by
+$W^2$. The simple factor has order divisible by four. Indeed it has even
+order, and a Sylow subgroup of order two would give a nontrivial sign
+character of the regular permutation representation. The prime factors
+with multiplicity thus pay for the chosen odd generator and two factors
+of $W$.
+
+\subsection{Lifting a prescribed square}
+
+For fixed square in $H$ and fixed projection $Y$ of a 2-element root,
+let $X=Y-I$, a nilpotent operator, and $\ell=\dim\ker X$.
+We claim that at most $2^{\ell(b-d)}$ roots lie above $Y$.
+
+First work in $\Aut(N)$ with a fixed square.
+Write $P_i=P_i(N)$ for the series in Section~\ref{powersection}, and
+$K_i$ for the automorphisms trivial modulo $P_{i+1}$. Displacement gives
+equivariant injections
+\[
+ K_i/K_{i+1}\longrightarrow\Hom(V,P_{i+1}/P_{i+2}),\qquad
+ f\longmapsto\bigl(x\mapsto x^{-1}f(x)\bmod P_{i+2}\bigr).
+\]
+Centrality and exponent two make this displacement a homomorphism on
+$N$ factoring through $V$. Additivity in $f$ follows because $K_1$ acts
+trivially on every layer. For this last fact induct on $i$. Modulo
+$P_{i+2}$, $x^2$ and $[x,y]$ for $x\in P_i,\ y\in N$ depend only on
+$x\bmod P_{i+1}$ and $y\bmod P_2$. Indeed $P_{i+1}/P_{i+2}$ is central of
+exponent two and the map $y\mapsto[x,y]\bmod P_{i+2}$ is a homomorphism
+into it. These squares and commutators generate the required layer.
+
+Two roots agreeing modulo $K_i$ differ modulo $K_{i+1}$ by a class fixed
+under conjugation by one of the roots. This follows by expanding equality
+of their squares in the elementary abelian layer. A fixed displacement is
+an intertwining map. The unipotent $Y$ has $\ell$ cyclic summands on $V$,
+so a target layer of dimension $w$ gives at most $2^{\ell w}$ possibilities.
+The layer dimensions sum to $b-d$. For an outer square, sum over its
+$|\Inn(N)|$ representatives in $\Aut(N)$ and divide by $|\Inn(N)|$, since
+every outer root has exactly that many lifts. This proves the claim.
+
+To absorb the multiplicity, adjoin a block $D_0:V\to\F_2^{b-d}$ satisfying
+$D_0X=0$. It has exactly $2^{\ell(b-d)}$ possible values, and the matrix
+\[
+        \begin{pmatrix}0&D_0\\0&X\end{pmatrix}
+\]
+is nilpotent with prescribed square $\operatorname{diag}(0,X^2)$.
+Here $X^2=Y^2-I$ is fixed. In the cyclic 2-step a single basis makes
+$\pi(U)$ upper unitriangular, so the whole matrix is strictly upper
+triangular. It remains to count two kinds of matrix roots in dimension $b$.
+
+\subsection{Two matrix counts}
+
+For any prescribed square, its strictly upper triangular roots inject into
+the strictly upper triangular square-zero matrices by a map that never
+increases rank. Construct the injection inductively by adjoining a last
+column. Suppose the old root has rank $r$ and the assigned square-zero
+matrix has rank $s\le r$. The first has at most $2^{b-1-r}$ choices of
+new column, a coset of its kernel if consistent. The second has exactly
+$2^{b-1-s}$ choices. When $s<r$ any injection suffices. When $s=r$ first
+assign the at most $2^r$ rank-preserving columns to the $2^s$ columns in
+the second image, which lies in its kernel. Then assign the rest
+injectively. The induction starts in dimension zero.
+
+For the square-zero count $T(b,r)$ at rank $r$, adjoining a column now gives
+\[
+ T(b,r)=2^rT(b-1,r)+(2^{b-r}-2^{r-1})T(b-1,r-1).
+\]
+Use $T(b,0)=1$, impossible ranks zero, and the recurrence for $1\le r\le b/2$.
+By Pascal's identity $T(b,r)\le\binom br2^{r(b-r)}$.
+
+For unrestricted nilpotent roots of a prescribed square $A$, with nullity
+$\ell$, use the upper bound $J(b,b)=1$ and for $1\le\ell<b$ set
+\[
+ J(b,\ell)=\max_{1\le u\le\min(\ell,b-\ell)}
+    \left\{\gauss{\ell+u}{\ell}2^{\ell u}J(b-\ell,u)\right\}.
+\]
+Indeed $K=\ker X\subseteq\ker A$. The induced root on the quotient by $K$
+has nullity $u=\dim\ker A-\ell$, forced by $A$ and $\ell$. This is positive
+by nilpotence and at most $\ell$ by the injection $\ker A/K\to K$ induced
+by $X$. The Gaussian coefficient counts choices for $K$. Fix $K$ and the
+induced operator. Two lifts differ by a map $D_1$ from the quotient to $K$
+killing the image of the induced operator, because $XD_1=D_1^2=0$ and
+equality of squares forces $D_1 X=0$. This gives the factor $2^{\ell u}$.
+
+The Gaussian coefficient is at most $2^{\ell u+\ell}$ by its product
+formula. Induction gives $J(b,\ell)\le2^{b+2\ell(b-\ell)}$, using
+$u(b-u)\le\ell(b-\ell)$. Thus for $b\ge1$ the sum is at most
+$b2^{b^2/2+b}\le2^{b^2/2+2b}$. Both root counts are covered by
+$W=2^{b^2/4+b}$ in the respective powers, as well as by $W=\Psi(b)$ with
+\begin{equation}\label{psiformula}
+ \Psi(0)=1,\qquad
+ \Psi(b)=\max\left\{\sum_{r=0}^{\floor{b/2}}T(b,r),\
+             \ceil{\sqrt{\sum_{\ell=1}^b J(b,\ell)}}\right\}
+ \quad (b\ge1).
+\end{equation}
+
+Finally fix an odd prime $p$ and let $f=\operatorname{ord}_p(2)$,
+$h=v_p(2^f-1)$, $l=\floor{d/f}$. The lifting-the-exponent formula gives
+$v_p(G_d)=lh+v_p(l!)\le(d/f)(h+1/(p-1))$. For $p=3$ use $f=2,h=1$.
+For $p\ge5$, $h/f<1/\log p$ and $f\ge3$. Both bounds are at most $3d/4$,
+so $D(d,k)\le k^{3d/4}$. This finishes Proposition~\ref{fixed}.
+\hfill$\square$

@@ -1,0 +1,146 @@
+\section{The first two extensions}\label{orbits}
+
+Let $M_d$ be the number of $\GL_d(2)$-orbits on ordered pairs of binary
+quadratic forms in $d$ variables. Define $U_d$ by the formal identity
+\begin{equation}\label{orbitseries}
+ \sum_{d\ge0}U_dx^d=\prod_{e\ge1}\frac{1}{(1-2x^e)^2(1-4x^{2e})}.
+\end{equation}
+
+\begin{lemma}\label{pair}
+At step two the number of isomorphism types is at most $2M_d$ and
+$M_d\le U_d$. Also $2U_d\le 2^{4d}$ for $d\ge1$.
+\end{lemma}
+\begin{proof}
+Take representatives of the nonzero quadrics $q$ modulo $\GL_d(2)$
+for the first extension $Y$. The image of $\Aut(Y)$ on $V$ is the
+stabilizer of $q$, by extension classification. By \eqref{cap},
+$R(Y)\le D$, and $\mathcal L(Y)$ has dimension $D-1$. There are at most
+two cosets, each invariant. The action on a coset is affine, with linear
+part the action on $\mathcal L(Y)$. The fixed set of each acting element is
+empty or has the same size as its linear fixed space. Burnside's lemma
+bounds the orbit count on either coset by the orbit count on $\mathcal L(Y)$,
+in turn at most that on $H^2(V)$ under the stabilizer, by the equivariant
+surjection. Summing over $q$ proves the first assertion.
+
+For $T\in\GL_d(2)$ put $c=\dim C_{\operatorname{Mat}_d}(T)$ and let $z$
+be the dimension of its space of invariant quadratic forms. Write $m_{f,e}$
+for the multiplicities of the elementary divisors $f^e$. Here $f\ne X$
+is monic irreducible. We claim
+\begin{equation}\label{quad}
+ 2z\le c+\eta,\qquad
+ \eta=\sum_{e\ge1}\bigl(2-(e\bmod 2)\bigr)m_{X+1,e}\le d .
+\end{equation}
+Indeed the dimension of the full invariant bilinear space is at most $c$.
+The centralizer formula, by counting maps between cyclic modules, is
+$c=\sum_{f,j}\deg(f)(\sum_{e\ge j}m_{f,e})^2$. For maps to the dual,
+one factor in each square uses the reciprocal polynomial. Apply
+Cauchy--Schwarz. Cross terms in a quadratic form between different
+blocks, counted twice, occupy at most the off-diagonal part of the
+bilinear dimension, by transposition.
+
+For one cyclic block of dimension $l$ the diagonal bilinear space has
+dimension $l$ if self-dual and zero otherwise. On a cyclic block an
+invariant alternating form $B_0$ is determined by the values
+$B_0(v,T^jv)$ for $1\le j\le\floor{l/2}$ and a cyclic vector $v$.
+Negative indices give the same values, the zero index gives zero, and
+$l$ consecutive powers yield a basis. For a fixed polar form two
+quadratic refinements differ by the square of a linear form. This
+contributes one possible dimension of invariants just on an $X+1$ block.
+These observations prove \eqref{quad}.
+
+Burnside's lemma by conjugacy class gives
+\[
+ M_d=\sum_{[T]}\frac{2^{2z}}{|C_{\GL_d(2)}(T)|}
+ \le\sum_{[T]}\frac{2^{c+\eta}}{|C_{\GL_d(2)}(T)|}.
+\]
+Here is a useful telescoping calculation for the last sum. With $\eta$
+omitted, the sum counts similarity classes of \emph{all} $d$-by-$d$
+matrices, by Burnside again. Its generating function is
+$\prod_{e\ge1}(1-2x^e)^{-1}$. Indeed the successive quotients of the
+monic invariant factors, listed from longest to shortest and ending
+with $1$, are arbitrary monic polynomials. A quotient at position $e$
+contributes $e$ times its degree.
+
+To restore $\eta$, primary components contribute independently. For the
+$X+1$ component, the fraction of invertible elements in its centralizer
+algebra is
+$\prod_e\prod_{j=1}^{m_{X+1,e}}(1-2^{-j})$. To see this, reduce modulo
+$X+1$ and order summands by length. The induced matrix is block triangular
+with one independent arbitrary diagonal block per length. Surjectivity
+modulo $X+1$ lifts to surjectivity by successive substitution, since a power
+of $X+1$ kills this component. This gives the displayed fraction.
+Accordingly each length $e$ has the unweighted series
+\[
+ H(x^e),\qquad H(t)=\sum_{a\ge0}\frac{t^a}{\prod_{j=1}^a(1-2^{-j})}.
+\]
+Coefficient comparison gives $(1-2t)H(2t)=H(t)$.
+For odd $e$ the weight changes $H(x^e)$ to $H(2x^e)$, and for even $e$
+to $H(4x^e)$. The ratios contribute another factor $(1-2x^e)^{-1}$
+for every $e$, and $(1-4x^e)^{-1}$ for even $e$. This proves
+\eqref{orbitseries} as an upper bound.
+
+Finally evaluate the series at $x=1/4$. Its value is at most
+$4(1-1/6)^{-2}(1-4/15)^{-1}<8$, by
+$\prod(1-u_i)\ge1-\sum u_i$ for $0\le u_i\le1$ after removing the
+first squared factor. Thus $2U_d<2^{2d+4}$, which suffices for $d\ge2$.
+For $d=1$ we have $M_1=U_1=4$.
+\end{proof}
+
+\subsection{The finite tree for exponents 11 through 53}\label{small}
+
+At step $i$ store a nonnegative integer $E\le C_d(i)$ with $E\ge e(Y)$.
+Set $N_0=2^{D+E}-1$ and for $1\le a\le d$ set
+\begin{equation}\label{tails}
+ N_a=\min\left(N_{a-1},\ \min_{1\le h\le a}
+ \left\{\floor{\frac{\gauss dh}{\gauss ah}\,2^{E+F_h(di-E)}}-1\right\}\right).
+\end{equation}
+These are upper bounds for the numbers of nonzero classes with
+$a(\xi)\ge a$. In Lemma~\ref{marklemma} multiply the probability by
+$2^{D+e(Y)}$, and remove the zero class, which satisfies every threshold.
+Replacing $e(Y)$ by $E$ is valid because $e+F_h(di-e)$ is nondecreasing
+in the integer $e$.
+
+Put $l=\min(d,C_d(i+1)-E)$. Give the vertex $N_a-N_{a+1}$ children
+in state $E+a$ for $0\le a<l$, and $N_l$ in state $E+l$. This gives
+a dominating tree. Match real children in order of decreasing $a(\xi)$
+against these children in order of decreasing increment. Every threshold
+up to $l$ is covered. An increment larger than $l$ is covered by the cap
+$C_d(i+1)$, by \eqref{cap}. Thus the assigned bound is valid for every
+child by \eqref{lhs}. This argument uses upper tails and does not require
+an upper bound on the number of classes with any one \emph{exact} value.
+
+For $d\le8$ start at step $10-d$ with the following rank counts at order
+1024 from \cite{Burrell,GRPS}. In increasing order of $d$ they are
+\[
+ 1,\quad 9121,\quad 780707,\quad 8055007,\quad
+ 745221348,\quad 48006401770,\quad 726896356,\quad 2965 .
+\]
+Every required group has a chain through that order at the same rank.
+For $d\ge9$ start at step two with $2U_d$ vertices. When $r=0,1$ use
+$1,2^D$ directly. At every starting step $i$ take $E=C_d(i)$.
+Iterate \eqref{tails} to $r=b-d$ and sum over ranks to obtain $V_b$.
+These instructions determine all the integers in this computation.
+The verifier \fn{scripts/binary.py} checks
+\[
+               V_b^{135}<2^{10b^3-27b^2}\qquad (11\le b\le53).
+\]
+The smallest difference $P(b)-\log V_b$ occurs at $b=15$ and is about
+$0.15447$. The integer comparisons use no logarithms.
+
+\paragraph{The effect of lines and planes.}
+At $b=15$ the target is $2^{205}$. Omit just the indicated values of $h$
+from the inner minimum in \eqref{tails}, leaving the running bound
+$N_{a-1}$ in place. The resulting totals have the following sizes,
+verified by \fn{scripts/diagnostics.py}.
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Omitted dimensions & none & $1$ & $2$ & $1,2$\\
+\midrule
+$\lfloor\log V_{15}\rfloor$ & 204 & 208 & 209 & 217\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus even omitting one of the two dimensions makes this particular
+upper bound too large. The experiment concerns the estimate in
+\eqref{tails}, without drawing a conclusion about other extension methods.

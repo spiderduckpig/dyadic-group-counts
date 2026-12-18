@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=1.08in,top=1.04in,bottom=1.07in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem,xcolor}
+\definecolor{ink}{RGB}{19,55,97}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={Cup products and prescribed squares in the enumeration of finite groups},
+ pdfsubject={An alternative proof of Erdos problem 1160 and the strict sum inequality},
+ pdfauthor={spiderduckpig},pdfkeywords={finite groups, cohomology, 2-groups, enumeration}}
+\setlist{itemsep=.25em,topsep=.3em}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{.13em}
+\setlength{\parindent}{1.25em}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\numberwithin{equation}{section}
+\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathrm C}
+\newcommand{\Z}{\mathrm Z}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\Hom}{\mathrm{Hom}}
+\newcommand{\Out}{\mathrm{Out}}
+\newcommand{\Aut}{\mathrm{Aut}}
+\newcommand{\Inn}{\mathrm{Inn}}
+\newcommand{\Sym}{\mathrm{Sym}}
+\newcommand{\im}{\mathrm{im}}
+\newcommand{\rank}{\mathrm{rank}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\gauss}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}_{\!2}}
+\newcommand{\fn}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Cup products and prescribed squares in the\\[4pt] enumeration of finite groups}\\[9pt]
+{\large \href{https://github.com/spiderduckpig}{spiderduckpig}}\\[4pt]
+{\small 18 December 2026}
+\end{center}
+\begin{abstract}
+Write $g(n)$ for the number of isomorphism classes of groups of order $n$.
+We prove $\log_2 g(2^b)\le 2b^3/27-b^2/5$ for every $b\ge 11$.
+The proof uses the full polynomial cohomology of an elementary abelian
+2-group to control how often a central extension can have many further
+extensions. For groups of mixed order we bound the number of square
+roots of a prescribed outer automorphism of the normal 2-core.
+These estimates give an alternative computer-assisted proof of
+Erd\H{o}s problem 1160 and of the stronger inequality
+$\sum_{n<2^m}g(n)<g(2^m)$ for every $m\ge7$.
+The pointwise and sum comparisons have been announced previously by
+Guillabert and Camelo and by Meng, respectively.
+The finite checks use integer and rational arithmetic.
+\end{abstract}
+
+\input{parts/introduction}
+\input{parts/powers}
+\input{parts/orbits}
+\input{parts/moments}
+\input{parts/extensions}
+\input{parts/quotients}
+\input{parts/finish}
+\input{parts/references}
+\end{document}

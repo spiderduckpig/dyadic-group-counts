@@ -1,0 +1,149 @@
+\section{A moment bound and the infinite range}\label{moments}
+
+For a path starting at step two set $E_2=1$ and
+\[
+ E_{i+1}=\min(C_d(i+1),E_i+a_i),\qquad
+ a_i=a(\xi_i),\qquad I_i=E_{i+1}-E_i,\qquad u_i=r-i-1 .
+\]
+Here $E_i\ge e(Y_i)$, $0\le I_i\le a_i$ and
+$\sum_{j=2}^i I_j\le C_d(i+1)-1=\sum_{j=2}^i\min(j,d)$.
+The total bit cost of the edges of this path satisfies
+\begin{equation}\label{paths}
+ \sum_{i=2}^{r-1} R(Y_i)\le (r-2)(D+1)+\sum_{i=2}^{r-2} u_i I_i.
+\end{equation}
+
+\begin{lemma}\label{moment}
+For $w\ge0$ put
+\[
+ L_{ih}=D-\floor{\frac{(d+1)i+d\binom h2}{h}},
+\]
+\[
+ J_i(w)=\min\left\{dw,\ 3+\min_{1\le h\le d}
+        \max\{(h-1)w,\ d\max(w,h)-L_{ih}\}\right\}.
+\]
+Suppose $r\ge2$ and $0\le w_i\le u_i$, with $v_i=u_i-w_i$ nonincreasing.
+The logarithm of the number of groups at rank $d$ is at most
+\begin{equation}\label{momentformula}
+ \log(2U_d)+(r-2)(D+1)
+       +\sum_{i=2}^{r-2}\bigl(J_i(w_i)+v_i\min(i,d)\bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+By \eqref{lhs}, $e(Y_i)\ge-i$. Thus \eqref{mark} gives
+$\E\gauss{a_i}{h}\le\gauss dh 2^{-L_{ih}}$
+conditionally on any vertex. We use
+\[
+ 2^{h(a-h)}\le\gauss ah<4\cdot 2^{h(a-h)}\quad(a\ge h).
+\]
+This follows from the product formula since
+$\prod_{j\ge1}(1-2^{-j})\ge (21/64)(7/8)>1/4$ by separating the first
+three factors. The event $a_i<h$ contributes at most $2^{(h-1)w}$ to
+$\E 2^{wa_i}$. On the remaining event
+$2^{wa_i}\le 2^{d(w-h)_++h^2}\gauss{a_i}{h}$, so its contribution is at
+most $4\cdot2^{d\max(w,h)-L_{ih}}$. Together with the trivial $2^{dw}$
+and $1+4<2^3$, this gives $\E 2^{wa_i}\le 2^{J_i(w)}$.
+
+Starting at a fixed vertex at step two, choose a uniform extension class
+at each stage and kill the path upon choosing zero. Every surviving path
+has probability $2^{-\sum_i R(Y_i)}$, so the number of leaves is the
+expectation of the reciprocal path probability times the survival indicator.
+In \eqref{paths} summation by parts bounds $\sum_i v_i I_i$ by
+$\sum_i v_i\min(i,d)$ using the prefix bound above. For the remaining
+sum use $w_i I_i\le w_i a_i$. The conditional moment bounds multiply
+by induction backwards along the tree, since paths killed at the next
+step contribute zero. Apply Lemma~\ref{pair} to the starting vertices.
+\end{proof}
+
+\paragraph{The range $54\le b<500$.}
+For each $1\le d\le b$ with $r\ge2$ take
+$w_i=\min\{u_i,\floor{2d/5}\}$. Round $\log(2U_d)$ upwards and restrict
+the minimum for $J_i$ to $1\le h\le\min(d,6)$. For $r<2$ use $rD$.
+Call the resulting integer $T_{b,d}$. The second part of
+\fn{scripts/binary.py} checks all $123\,319$ pairs. The minimum of
+\[
+  10b^3-27b^2-135\bigl(T_{b,d}+\ceil{\log b}\bigr)
+\]
+is $8748$, at $(b,d)=(54,16)$. The extra $\ceil{\log b}$ bits allow the
+sum over ranks.
+
+\subsection{Exponents from 500 onward}
+
+We give bounds at each rank with $b$ bits to spare. When $r\le2$
+even $2D$ suffices. By \eqref{cap} a general estimate is
+\begin{equation}\label{raw}
+ rD+\binom r3-\binom{(r-d)_+}3.
+\end{equation}
+If $r\ge3d$, it is
+$dr^2/2-dr/2+d^3/6+d^2/2+d/3\le dr^2/2+d^3/6$.
+After division by $b^3$ the latter bound equals
+$(1-(1-2d/b)^3)/12\le 7/96=2/27-1/864$, sufficient for the margin.
+
+We can now assume $d\ge125$ and $3\le r\le3d$. Put $\delta=r-d/2$.
+Choose $h$ satisfying
+\[
+ z_i=\frac{d+2-h}{2}-\frac{(1+1/d)i}{h}\ge h\qquad(2\le i\le r-2).
+\]
+Take $w_i=\min(u_i,z_i)$. Since $L_{ih}\ge dz_i$, we have
+$J_i(w_i)\le(h-1)u_i+3$. The residual weight $v_i$ is
+$(B_0-\lambda i)_+$ with
+\[
+ B_0=\delta+(h-4)/2,\qquad \lambda=1-(1+1/d)/h.
+\]
+For $0<\lambda_0\le\lambda$,
+\begin{equation}\label{residual}
+ V_0:=\sum_{i=2}^{r-2}v_i\min(i,d)
+ \le\frac{(B_0)_+^3-(B_0-\lambda_0 d)_+^3}{6\lambda_0^2}.
+\end{equation}
+Indeed set $G(y)=\sum_{i\ge1}i(y-i)_+$. For $y=k+t\ge0$ with integer
+$k$ and $0\le t<1$, direct summation gives
+$y^3-6G(y)=k(1-3t+3t^2)+t^3$. Hence $y_+^3-6G(y)$ is nonnegative and
+nondecreasing under translation by a positive integer. With $y=B_0/\lambda_0$
+use $V_0\le\lambda_0(G(y)-G(y-d))$ to obtain \eqref{residual}.
+
+Using the $4d$ bound from Lemma~\ref{pair} for the first two steps, a
+logarithmic bound from \eqref{momentformula} is
+\[
+ T=rd^2/2+rd/2-d^2+3d+4r+(h-1)r^2/2+V_0 .
+\]
+We prove $T+b<P(b)$, using
+$2b^3/27-rd^2/2=d\delta^2/3+2\delta^3/27$.
+
+\paragraph{Case $\delta\le0.4d$.}
+Use $h=2$, valid since $r\le0.9d$, and $\lambda_0=0.49$.
+Then $V_0\le0.695\delta_+^3$. We have
+\[
+ T+b-P(b)\le
+ -0.175d^2+6.5d+1.6d\delta+0.7\delta^2+5\delta
+       -d\delta^2/3-2\delta^3/27+0.695\delta_+^3.
+\]
+For $-d/2\le\delta\le0$ the terms in $\delta$ have nonpositive sum.
+For $0\le\delta\le0.4d$ they contribute at most
+$d(1.64\delta-0.075\delta^2)\le9d$. In both cases the bound is negative.
+
+\paragraph{Case $0.4\le x=\delta/d\le2.5$.}
+Use $h=8$ and $\lambda_0=0.87$. Now
+$z_i\ge d/8-3-3/8>8$ and $B_0=\delta+2$. Put
+\[
+ P_0(x)=x^2/3+2x^3/27-
+ \frac{x^3-(x-0.87)_+^3}{6(0.87)^2}.
+\]
+Expanding $T$ and using \eqref{residual} gives
+\[
+ \frac{P(b)-b-T}{x^2d^3}
+ \ge\frac{P_0(x)}{x^2}-
+ \left(0.012+\frac{3.7+4.6/x+0.575/x^2}{125}
+            +\frac{6.5+5x}{125^2 x^2}\right).
+\]
+Indeed the $0.012$ bounds the shift from $x$ to $x+2/d$ in the cubic
+since $((x+0.016)^3-x^3)/x^2\le3(0.016)(1+0.016/0.4)^2$.
+The parenthesis decreases and is less than $0.167$ at $0.4$, and less
+than $0.081$ at $1.1$. Up to $1.1$,
+$P_0(x)/x^2\ge 1/3-1.1(1/(6(0.87)^2)-2/27)>0.172$.
+For $x\ge1.1$, the arithmetic--geometric mean inequality gives
+\[
+ \frac{P_0(x)}{x^2}
+ =\frac{2x}{27}+\frac13-\frac1{1.74}+\frac{0.5}{x}-\frac{0.145}{x^2}
+ \ge2\sqrt{0.365\cdot2/27}+\frac13-\frac1{1.74}>0.087 .
+\]
+All decimal constants here are exact rationals. This proves
+Theorem~\ref{powers}. \hfill$\square$

@@ -1,0 +1,84 @@
+[1/5] uv run --locked scripts/binary.py
+b = 11   worst d =  6   log2 upper =   62.806539   margin =  11.586054
+b = 12   worst d =  6   log2 upper =   92.782999   margin =   6.417001
+b = 13   worst d =  7   log2 upper =  126.003805   margin =   2.936936
+b = 14   worst d =  7   log2 upper =  163.149711   margin =   0.909548
+b = 15   worst d =  7   log2 upper =  204.845529   margin =   0.154471
+b = 16   worst d =  7   log2 upper =  251.887412   margin =   0.319995
+b = 17   worst d =  7   log2 upper =  304.585326   margin =   1.540600
+b = 18   worst d =  7   log2 upper =  363.560094   margin =   3.639906
+b = 19   worst d =  7   log2 upper =  429.158122   margin =   6.715952
+b = 20   worst d =  7   log2 upper =  501.582855   margin =  11.009738
+b = 21   worst d =  7   log2 upper =  581.115974   margin =  16.684026
+b = 22   worst d = 13   log2 upper =  669.131630   margin =  22.809111
+b = 30   worst d = 18   log2 upper = 1751.474194   margin =  68.525806
+b = 40   worst d = 25   log2 upper = 4276.754648   margin = 143.986093
+b = 50   worst d = 32   log2 upper = 8509.343916   margin = 249.915344
+b = 53   worst d = 34   log2 upper = 10179.562211   margin = 286.563715
+Rank and exponent pairs checked 123319
+Least (slack times 135, b, rank) (8748, 54, 16)
+PASS
+
+[2/5] uv run --locked scripts/compare.py
+Tail constants verified.
+m =  1: max          1, sum            1, endpoint              1
+m =  2: max          1, sum            3, endpoint              2
+m =  3: max          2, sum            9, endpoint              5
+m =  4: max          5, sum           28, endpoint             14
+m =  5: max         15, sum           93, endpoint             51
+m =  6: max         52, sum          319, endpoint            267
+m =  7: max        267, sum         1268, endpoint           2328
+m =  8: max       2328, sum         7012, endpoint          56092
+m =  9: max      56092, sum        92804, endpoint       10494213
+m = 10: max   10494213, sum     11759892, endpoint    49487367289
+ m    log2 upper   log2 lower     slack    largest term (s,b,j,k), k=0 for a batch
+ 11       50.5974      50.6555    0.0581   (7, 4, 3, 15)
+ 12       67.7343      69.8415    2.1072   (9, 3, 4, 0)
+ 13       90.0845      94.5440    4.4595   (13, 0, 0, 0)
+ 14      122.0700     122.7079    0.6379   (3, 11, 1, 3)
+ 15      154.5826     156.7261    2.1435   (3, 12, 1, 3)
+ 16      191.9901     197.5640    5.5739   (3, 13, 1, 3)
+ 17      242.6028     242.7316    0.1288   (17, 0, 1, 0)
+ 18      285.5134     295.6587   10.1453   (3, 15, 1, 3)
+ 19      343.2495     356.5740   13.3244   (3, 16, 1, 3)
+ 20      407.4594     422.7429   15.2835   (3, 17, 1, 3)
+ 21      485.0193     498.6222   13.6030   (21, 0, 0, 0)
+ 22      559.7890     583.5789   23.7899   (3, 19, 1, 3)
+ 30     1544.1604    1611.5887   67.4283   (3, 27, 1, 3)
+ 40     3891.5685    4045.5838  154.0153   (3, 37, 1, 3)
+ 50     7891.2705    8162.7537  271.4832   (3, 47, 1, 3)
+ 60    13994.6156   14421.5838  426.9682   (3, 57, 1, 3)
+ 70    22636.8797   23255.5838  618.7041   (3, 67, 1, 3)
+ 80    34269.4520   35102.7538  833.3018   (3, 77, 1, 3)
+ 90    49332.8261   50431.5838 1098.7578   (3, 87, 1, 3)
+100    68273.8213   69665.5838 1391.7625   (3, 97, 1, 3)
+109    89001.6934   90686.5838 1684.8904   (3, 106, 1, 3)
+Smallest gaps (bits, m) [(0.058146919296959254, 11), (0.12879986319555314, 17), (0.6378565873435917, 14)]
+PASS
+
+[3/5] uv run --locked scripts/diagnostics.py
+b = 15, omitted (), integer part of log2 = 204, bound = 46200729169616838035522266975086987327440063620397310196539774
+b = 15, omitted (1,), integer part of log2 = 208, bound = 610202357854173599125963512247641211285848322716945657099936126
+b = 15, omitted (2,), integer part of log2 = 209, bound = 1241208461818954611078468364868533117924957050598822016074867070
+b = 15, omitted (1, 2), integer part of log2 = 217, bound = 374395049083058306411242791825593408338352638482854923308015247742
+m = 11, (b,j,k) = (4,3,15)
+Term with integer matrix counts 969706045440000
+Lower bound 1773495111926582
+Term with uniform exponential bound 602554362253803520
+Both sensitivity checks passed.
+
+[4/5] uv run --locked checks/binary_primary.py
+Small range exact totals and maximizing ranks matched 43
+Medium range exact maxima and slacks matched 446 exponents 123319 rank pairs
+Minimum slack times 135, exponent, rank (8748, 54, 16)
+Independent primary binary audit passed.
+
+[5/5] uv run --locked checks/audit_primary.py
+GAP simple groups 41 simple powers 46
+All unrestricted and trivial-core counts agree below 262144
+All binary and matrix-root inputs agree through b = 109
+All 185863 nonzero terms agree in 11 <= m <= 109
+SHA256 of the exact bound pairs with indices 427bc287759a2baed5828ad50d99016f1849ede6651cf5923cae247703e1be8a
+Three smallest gaps in bits with exponents [(0.058146919296959254, 11), (0.12879986319555314, 17), (0.6378565873435917, 14)]
+
+All finite checks passed. The mathematical argument is in proofs/erdos1160.pdf.

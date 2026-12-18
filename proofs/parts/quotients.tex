@@ -1,0 +1,226 @@
+\section{Counting the possible quotients}\label{quotients}
+
+Here we bound groups $\Gamma$ of order $2^jk$ with $O_2(\Gamma)=1$.
+We use three classification-based facts in addition to King's theorem.
+
+\begin{enumerate}[label=(\roman*)]
+\item There are at most two nonabelian simple groups of each order
+\cite{Order}. Each has order at least 60.
+\item For a nonabelian finite simple group $S$, $|\Out(S)|<\log |S|$
+\cite{Kohl}.
+\item In a nonabelian simple group two Sylow $p$-subgroups can be chosen
+with trivial intersection. In any finite group with trivial $p$-core three
+suffice \cite{MZ,BH}.
+\end{enumerate}
+The first intersection assertion gives $|S|_p^2\le|S|$ by counting the
+product set. The second gives $2^jk\le k^3$ by multiplying the three
+indices. Therefore, for $k>1$ odd and $k<2^z$, with $s=j+z$ and $z$ integral,
+\begin{equation}\label{jrange}
+        0\le j\le \min\{s-2,\floor{(2s-1)/3}\}.
+\end{equation}
+
+A minimal normal subgroup is either elementary abelian or $S^t$ for
+nonabelian simple $S$. In a step with kernel $M$ and quotient $A$,
+if $M=S^t$ then $|\Out(M)|=|\Out(S)|^t t!$. For each outer action
+there is at most one extension group, since $M$ is centerless.
+For $M=\F_p^h$ the action is irreducible. There are at most
+$\floor{|A|_{p'}/h}$ possible irreducible modules of dimension $h$
+up to isomorphism, with $|A|_{p'}=|A|/|A|_p$. Indeed each has a nonzero
+vector fixed by a Sylow $p$-subgroup $P_0$, so occurs as a quotient of
+the permutation module on $A/P_0$. Count composition factors by dimension.
+
+\subsection{An estimate by Sylow ranks}\label{chief}
+
+For a group $G$ of order at most $2^s$, write $p^{e_p}\parallel|G|$,
+let $l_p$ be the rank of a Sylow $p$-subgroup and put $x_p=e_p\log p$.
+Define
+\[
+ F_0(e,l)=\frac{le(e-l)}2-\binom{e-l}{2},\qquad
+ L(G)=\sum_{p\mid |G|}(\log p)F_0(e_p,l_p).
+\]
+
+\begin{lemma}\label{rankcost}
+For any nonempty collection $\mathcal A$ of isomorphism types of order
+at most $2^s$, $s\ge1$, and any real weights $w(G)$,
+\begin{equation}\label{rankcosteq}
+ \log\sum_{G\in\mathcal A}2^{w(G)}
+ \le 3s+\max_{G\in\mathcal A}\{L(G)+w(G)+C(G,s)\}.
+\end{equation}
+One may take $C(G,s)=(s^2/2)\max(1,s/60)$. If $s\le42$ one may instead
+take $C(G,s)=(s^2-\sum_p x_p^2)/2$.
+\end{lemma}
+\begin{proof}
+Construct the group as successive extensions along a chief series starting
+at the trivial quotient. Record the ordered word of kernel sizes, each at
+least two. There are at most $2^{2s}$ words with product at most $2^s$,
+including the empty word. Indeed their number with product at most $x$
+satisfies $f(x)=1+\sum_{2\le n\le x}f(x/n)$. Induction gives
+$f(x)\le x^2$ for $x\ge1$, using $\sum_{n\ge2}n^{-2}\le3/4$ for the
+inductive step $x\ge2$.
+
+Fix one step with quotient $A$ and kernel $M$. Write $q=\log|A|$,
+$y=\log|M|$. For a nonabelian kernel there are at most
+$2\log_{60}|M|\le|M|$ choices for the kernel at its specified size.
+At most $q$ generators for $A$ suffice, so the action costs at most
+$q\log|\Out(M)|$ bits. For $M=S^t$, Kohl's bound gives
+$|\Out(M)|\le(y/t)^t t!\le y^t$. Thus the action costs at most
+$qy\max(1,s/60)$, since $t\le y/\log 60$ and $\log s/\log 60\le s/60$
+for $s\ge60$. For an elementary kernel the action costs at most $q$,
+which also suffices. Summing $qy$ gives at most $s^2/2$.
+
+For the sharper version when $s\le42$ count only pairs of logarithmic
+contributions from \emph{different} primes. Write $q_p=\log |A|_p$ and
+$y_p=\log|M|_p$. The allowance at this step is $qy-\sum_p q_p y_p$.
+For an elementary $p$-kernel this covers $q-q_p$ by the permutation-module
+bound. For $M=S^t$, every $y_p\le y/2$, so the allowance is at least
+$qy/2$. In this range $|\Out(M)|\le\sqrt{|M|}$. Indeed for $|S|\ge2048$,
+$y^t\le42^t\le |S|^{t/2}$. Below 2048, the pairs $(|S|,|\Out(S)|)$ are
+$(60,2),(168,2),(360,4),(504,3),(660,2),(1092,2)$ \cite{CT}.
+For $1\le t\le7$ with $|S|^t\le2^{42}$, the inequality
+$(|\Out(S)|^t t!)^2\le |S|^t$ is checked directly. This proves the
+claimed action estimate by summing over steps.
+
+It remains to count extension classes for elementary kernels.
+Suppose $M=\F_p^h$. Let $P_0$ be a Sylow $p$-subgroup of $A$ of order
+$p^i$ and rank $l$, and let its preimage $\widetilde P$ have rank $l+a$.
+Then $0\le a\le h$ and the image of
+$\Hom(\widetilde P,\F_p)\to\Hom(M,\F_p)$ has dimension $a$.
+Write $W_0$ for the common kernel of these forms on $M$, of dimension
+$c=h-a$. Then $W_0$ is $P_0$-invariant. The extension restricted to $P_0$
+and pushed onto $M/W_0$ splits, since the extending homomorphisms give
+a retraction onto $M/W_0$. Thus its original restricted class lies in the
+image of $H^2(P_0,W_0)$ in $H^2(P_0,M)$. Restriction to $P_0$ is injective
+by transfer. There are at most $\binom ha p^{ac}$ choices of $W_0$, by
+choosing pivot columns for the forms. By \eqref{relation} the cost for
+this $a$ is at most
+\[
+                      \binom ha p^{c(R_p(i,l)+a)} .
+\]
+Summing the binomial prefactors for the choices of $a$ costs at most
+$2^h\le |M|$. Together with the kernel choices at nonabelian steps this
+costs at most $2^s$.
+
+For a fixed prime, both the Sylow rank and the difference of its order
+exponent and rank are nondecreasing through the series. Indeed Sylow
+subgroups map onto Sylow subgroups, and a kernel of $p$-part $p^v$ can
+increase rank by at most $v$. Put $D_0=l_p$ and $e=e_p$ at the end of a
+path. At the elementary $p$-steps, the difference increases by $c$. Thus
+$\sum c\le e-D_0$ and $\sum c(i-l)\le\binom{e-D_0}2$, by using disjoint
+integer intervals of length $c$ starting at $i-l$.
+Since $l+a\le D_0$, we have
+$R_p(i,l)+a\le B(D_0)+(D_0-1)(i-l)$. Therefore
+\[
+ \sum c(R_p(i,l)+a)\le
+ (e-D_0)B(D_0)+(D_0-1)\binom{e-D_0}2=F_0(e,D_0).
+\]
+This proves the pathwise bound. For precision about varying ranks,
+fix the word, the nonabelian kernel choices and the elementary increments
+$a$ first, and prune paths that cannot finish in $\mathcal A$. Choose a
+child uniformly at each remaining node. Each leaf has probability at
+least the reciprocal of the product of the local branching bounds along
+its path. The weighted sum of leaves is at most the largest such product
+times the corresponding leaf weight, maximized jointly. Now sum the
+kernel choices and binomial prefactors as above, and finally the words.
+\end{proof}
+
+\paragraph{Two consequences.}
+We have $F_0(e,l)\le e^3/8$. For orders with 2-part $2^j$ and odd part
+less than $2^z$, $s=j+z$, one has $\sum_{p>2}x_p\le z$ and
+$e_p\le12z/19$ for $p>2$, since $3^{12}>2^{19}$. Hence
+\begin{equation}\label{easycost}
+              L(G)\le j^3/8+18z^3/361 .
+\end{equation}
+For $O_2(G)=1$, the intersection theorem gives $j\le2s/3$.
+Convexity in $j$ after putting $z=s-j$ shows that the right side of
+\eqref{easycost} is at most $18s^3/361$. In particular the number of all
+such quotients of order at most $2^s$ has logarithm at most
+\begin{equation}\label{overall}
+       \frac{18s^3}{361}+\frac{s^2}{2}\max(1,s/60)+3s.
+\end{equation}
+
+\subsection{Small quotients}\label{smallquot}
+
+The following finite calculation is used only when $s\le18$ or $z\le8$.
+Each possible nonabelian minimal normal kernel $M=S^t$ in every quotient
+then has size at most $2^{18}$. In the second range this follows from
+$|M|\le |M|_{2'}^2\le k^2$, since all intermediate odd parts divide $k$.
+Use the 41 pairs $(|S|,|\Out(S)|)$ through
+order $2^{18}$ in the GAP Character Table Library \cite{CT}, including
+both groups of order $20160$. For each $t$ with $|S|^t\le2^{18}$ list
+$(w,o)=(|S|^t,|\Out(S)|^t t!)$. Multiplicities are retained.
+
+For a group with $O_2(\Gamma)=1$ and minimal normal subgroup $M$, set
+$A=\Gamma/M$. The subgroup $O_2(A)$ injects into $\Out(M)$. Indeed let
+$E$ be the preimage of the kernel on $O_2(A)$. Then $E=M C_E(M)$.
+If $M$ is centerless, $C_E(M)$ is a normal 2-subgroup of $\Gamma$.
+If $M$ is elementary abelian, it has odd order and is central in $E$.
+Then $E$ is the direct product of $M$ and its unique Sylow 2-subgroup.
+Either way $E=M$.
+
+Define $M_2(1)=0$. For odd $k>1$, let $M_2(k)$ be the maximum of
+\begin{align*}
+ v_2(|\GL_h(p)|)+M_2(k/p^h)
+       &\quad (p^h\mid k,\ p\text{ prime},\ h\ge1),\\
+ v_2(wo)+M_2(k/w_{2'})
+       &\quad ((w,o)\text{ on the list},\ w_{2'}\mid k).
+\end{align*}
+Here $w_{2'}$ is the odd part of $w$. Applying the injection and
+induction to $A/O_2(A)$ shows $j\le M_2(k)$ in this calculation.
+The same argument restricts the individual kernel choices below.
+
+\paragraph{Unrestricted count $T_0(n)$.}
+Use the known count for $n\le1024$. For larger prime powers take
+\begin{equation}\label{pcount}
+ T_0(p^e)=\sum_{l=1}^e\ \prod_{i=l}^{e-1}\frac{p^{R_p(i,l)}-1}{p-1}.
+\end{equation}
+For fixed rank, repeatedly factor out a central subgroup of order $p$
+in the Frattini subgroup. Each reconstruction is a nonsplit central
+extension, and nonzero scalar multiples of an extension class give
+isomorphic groups. This proves \eqref{pcount} by \eqref{relation}.
+For all remaining orders sum the following contributions over possible
+minimal normal kernels, where $q=n/|M|$.
+
+\begin{enumerate}[label=(\alph*)]
+\item For $M=C_p^h$ with $p^h\mid n$, set $i=v_p(q)$. The contribution is
+\[
+ T_0(q)\,a(p,h,q)
+   \left(1+\frac{p^{hB(i)}-1}{p-1}\right),
+ \qquad
+ a(p,h,q)=
+ \begin{cases}
+ \prod_{r^f\parallel q,\, r\mid(p-1)} r^f&h=1,\\
+ \floor{q_{p'}/h}&h>1 .
+ \end{cases}
+\]
+Here $r$ ranges over primes. The first action count bounds homomorphisms
+to $C_{p-1}$ by factoring through the abelianization and counting on
+cyclic factors. The second was proved at the start of the section.
+Restriction to a Sylow subgroup and \eqref{relation} bound the cohomology.
+Scalar multiplication commutes with every action, so we may count the
+zero class and the lines of nonzero classes.
+\item For each $(w,o)$ on the list with $w\mid n$, use
+$T_0(q)o^{\Omega(q)}$, where $\Omega(q)$ counts prime factors with
+multiplicity. Indeed a group of order $q$ needs at most $\Omega(q)$
+generators and the centerless kernel has no further cohomology cost.
+\end{enumerate}
+
+\paragraph{Count $h(j,k)$ with trivial 2-core.}
+For $j=0$ use $T_0(k)$, and for $j>M_2(k)$ use zero. Otherwise take the
+smaller of $T_0(2^jk)$ and the same kernel sum with these modifications.
+
+\begin{enumerate}[label=(\roman*)]
+\item Omit elementary 2-kernels. Write $v=v_2(|\Out(M)|)$, $i=v_2(q)$.
+Omit this kernel if $i>v+M_2(q_{2'})$, by the injection just proved.
+\item If $q=2^i$, replace the whole contribution by $\gauss vi$, or by
+one for an elementary kernel of prime order. Indeed the quotient embeds
+in $\Out(M)$, so its conjugacy class of images suffices, allowing changes
+of identification of the quotient. For odd elementary $M$ extensions split
+by coprimality, and for centerless $M$ the outer action determines the
+extension. The images can be conjugated inside a fixed Sylow 2-subgroup.
+It is cyclic in the prime-order case.
+\end{enumerate}
+We used that a group of order $2^v$ has at most $\gauss vi$ subgroups
+of order $2^i$. Quotient by a central involution. Subgroups containing
+it contribute at most $\gauss{v-1}{i-1}$, and for each remaining image
+there are at most $2^i$ complements since, if one exists, the others are
+graphs of homomorphisms to $C_2$. The Gaussian recursion proves the bound.
